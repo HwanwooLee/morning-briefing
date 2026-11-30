@@ -2284,5 +2284,131 @@
     "indicator": null,
     "title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
     "link": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html"
+  },
+  {
+    "date": "2026-11-27",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs?",
+    "link": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html"
+  },
+  {
+    "date": "2026-11-27",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
+    "link": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
+  },
+  {
+    "date": "2026-11-28",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
+    "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+  },
+  {
+    "date": "2026-11-28",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
+    "link": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html"
+  },
+  {
+    "date": "2026-11-28",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "AI data center boom strains construction labor across the U.S.",
+    "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
+  },
+  {
+    "date": "2026-11-29",
+    "section": "지정학",
+    "category": "암호화폐",
+    "region": null,
+    "indicator": null,
+    "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+    "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html"
+  },
+  {
+    "date": "2026-11-29",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+    "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "지정학",
+    "category": "정치·정책",
+    "region": null,
+    "indicator": null,
+    "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+    "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+    "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "AI·빅테크",
+    "category": "지정학",
+    "region": null,
+    "indicator": null,
+    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "지정학",
+    "category": "지정학",
+    "region": null,
+    "indicator": null,
+    "title": "China's factory activity contracts for a second month in November as economy falters",
+    "link": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "지정학",
+    "category": "정치·정책",
+    "region": null,
+    "indicator": null,
+    "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+    "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "경제·금리",
+    "category": "경제지표",
+    "region": "일본",
+    "indicator": "금리 결정",
+    "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+    "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+  },
+  {
+    "date": "2026-11-30",
+    "section": "지정학",
+    "category": "지정학",
+    "region": null,
+    "indicator": null,
+    "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+    "link": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
   }
 ]

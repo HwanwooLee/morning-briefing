@@ -1,10 +1,10 @@
 {
   "mode": "ai",
   "model": "claude-sonnet-5-5",
-  "updated_at": "2026-11-27T13:31:20.199794+09:00",
+  "updated_at": "2026-11-30T12:42:11.449724+09:00",
   "window": {
-    "from": "2026-11-26T08:00:00+09:00",
-    "description": "2026-11-26 08:00 이후"
+    "from": "2026-11-27T08:00:00+09:00",
+    "description": "2026-11-27 08:00 이후"
   },
   "indices": [
     {
@@ -12,10 +12,10 @@
       "source": "FRED",
       "code": "NASDAQCOM",
       "market": "US",
-      "date": "2026-11-25",
-      "close": 23585.8,
-      "prev_close": 23733.54,
-      "change_pct": -0.62,
+      "date": "2026-11-27",
+      "close": 24129.5,
+      "prev_close": 23585.8,
+      "change_pct": 2.31,
       "delayed": false
     },
     {
@@ -23,10 +23,10 @@
       "source": "FMP",
       "code": "^GSPC",
       "market": "US",
-      "date": "2026-11-25",
-      "close": 7182.78,
-      "prev_close": 7201.09,
-      "change_pct": -0.25,
+      "date": "2026-11-27",
+      "close": 7297.49,
+      "prev_close": 7182.78,
+      "change_pct": 1.6,
       "delayed": false
     },
     {
@@ -34,10 +34,10 @@
       "source": "ECOS",
       "code": "802Y001/0001000",
       "market": "KR",
-      "date": "2026-11-26",
-      "close": 4711.21,
-      "prev_close": 4697.51,
-      "change_pct": 0.29,
+      "date": "2026-11-27",
+      "close": 4915.68,
+      "prev_close": 4711.21,
+      "change_pct": 4.34,
       "delayed": false
     }
   ],
@@ -153,18 +153,18 @@
   },
   "items": [
     {
-      "title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
-      "title_ko": "쿠웨이트 드론 공격으로 이탈리아인 2명 사망, 트럼프 \"이란 전쟁은 내가 원할 때 끝난다\"",
+      "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+      "title_ko": "북한 김정은, 시진핑 초청으로 중국 방문 예정…관영 매체 보도",
       "summary": [
-        "쿠웨이트에서 일어난 드론 공격으로 이탈리아인 두 명이 숨졌다.",
-        "트럼프는 이란과의 전쟁이 \"내가 원할 때\" 끝난다고 말했다.",
-        "이란 외무장관 아바스 아라그치는 이번 사건이 \"수상하며 미리 짜 놓은 전쟁의 각본처럼 보인다\"고 말했다.",
+        "북한 지도자 김정은이 중국을 국빈 방문할 예정이라고 관영 매체가 보도했다.",
+        "이번 방문은 중국 국가주석 시진핑의 초청에 따른 것이다.",
+        "해당 내용은 관영 매체 보도를 근거로 한다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
-      "published": "2026-11-27T03:30:23+00:00",
-      "date": "2026-11-27",
+      "link": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+      "published": "2026-11-30T03:30:44+00:00",
+      "date": "2026-11-30",
       "older": false,
       "source": "지정학",
       "category": "지정학",
@@ -173,124 +173,124 @@
       "label": "지정학"
     },
     {
-      "title": "China industrial profits growth surges to a 5-month high of 20.1% in October",
-      "title_ko": "중국 10월 산업이익 증가율, 5개월 만에 최고치인 20.1%로 급등",
+      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+      "title_ko": "일본은행, 2027년 월간 근원 물가상승률이 3%를 넘을 수 있다고 시사",
       "summary": [
-        "중국의 10월 산업이익 증가율이 20.1%로 5개월 만에 가장 높은 수준을 기록했다.",
-        "중국 경제는 AI 관련 제조업과 수출이 성장을 이끄는 한편 가계 소비는 부진한, 두 가지 속도로 움직이고 있다.",
-        "이러한 흐름 속에서 AI 관련 제조업과 수출이 성장의 동력 역할을 하고 있다.",
+        "일본은행이 2027년에 월간 근원 물가상승률이 3%를 넘을 수 있다고 언급했다.",
+        "우에다 총재는 일본의 생산자물가지수가 약 7% 수준의 높은 상승률을 이어가고 있다고 지적했다.",
+        "우에다 총재는 이러한 높은 생산자물가의 배경으로 AI 관련 수요, 높은 유가, 엔화 약세를 꼽았다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
-      "published": "2026-11-27T02:04:09+00:00",
-      "date": "2026-11-27",
+      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "published": "2026-11-30T03:26:34+00:00",
+      "date": "2026-11-30",
       "older": false,
       "source": "경제·금리",
-      "category": "지정학",
-      "region": null,
-      "indicator": null,
-      "label": "지정학"
-    },
-    {
-      "title": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
-      "title_ko": "엔비디아 칩 구매자들, GPU를 사려면 중국 임차인을 배제하라는 요구받아, 소식통 전언",
-      "summary": [
-        "미국 상무부 산업안보국(BIS)의 새 규정은 \"허점\"을 막으려는 취지였다고 제이미슨 그리어 미국 무역대표부(USTR) 대표가 밝혔다.",
-        "그리어 대표는 수요일 CNBC의 \"스쿼크 박스\"에 출연해 이 같은 입장을 전했다.",
-        "제목에 따르면 소식통들은 엔비디아 칩 구매자들이 GPU를 구매하려면 중국 임차인을 배제하라는 말을 들었다고 전했다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
-      "published": "2026-11-26T17:04:54+00:00",
-      "date": "2026-11-27",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
-      "title_ko": "구매자 주의? 엔비디아의 큰 변동성이 단일 종목 ETF의 위험을 드러내다",
-      "summary": [
-        "ETF Action 공동 창업 파트너 마이크 애킨스와 그래나이트셰어즈 CEO 윌 라인드가 등장한다.",
-        "두 사람은 엔비디아의 급격한 손실과 최근의 반등에 대해 각자 의견을 밝혔다.",
-        "기사 제목은 엔비디아의 변동성이 단일 종목 ETF의 위험을 드러냈다는 관점을 제시한다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
-      "published": "2026-11-26T16:00:01+00:00",
-      "date": "2026-11-27",
-      "older": false,
-      "source": "시장·암호화폐·유동성",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-      "title_ko": "미국의 관세 인상 위협, 무역 협정 체결을 압박하는 상대국들",
-      "summary": [
-        "미국은 14개 교역 상대국을 겨냥한 새로운 관세 조치를 계획했다.",
-        "미국은 일부 국가에는 워싱턴과 무역 협정을 맺으면 더 낮은 관세율을 적용하겠다고 제안했다.",
-        "관세 인상 위협이 교역 상대국들에 무역 협정 체결 압박을 더하고 있다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
-      "published": "2026-11-26T12:46:55+00:00",
-      "date": "2026-11-26",
-      "older": false,
-      "source": "경제·금리",
-      "category": "지정학",
-      "region": null,
-      "indicator": null,
-      "label": "지정학"
-    },
-    {
-      "title": "Global stocks rally as investors shrug off U.S. tariffs and AI jitters to 'fish for bargains'",
-      "title_ko": "글로벌 증시, 투자자들이 미국 관세와 AI 우려를 떨치고 '저가 매수'에 나서며 반등",
-      "summary": [
-        "투자자들은 수요일 백악관이 발표한 새로운 관세 조치를 대수롭지 않게 받아들인 것으로 보인다.",
-        "이번 관세는 주요 교역 상대국 12곳 이상을 겨냥한 것이다.",
-        "제목에 따르면 글로벌 증시는 관세와 AI 관련 불안 속에서도 반등했다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html",
-      "published": "2026-11-26T12:22:25+00:00",
-      "date": "2026-11-26",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "2026년도 의안 제36호 - 통화정책방향",
-      "title_ko": null,
-      "summary": [
-        "2026년도 의안 제36호는 통화정책방향에 관한 안건이다.",
-        "이 안건의 회의일자는 2026년 11월 26일이다.",
-        "기사 정보에 제시된 내용은 안건 번호, 안건명, 회의일자이다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.bok.or.kr/portal/bbs/P0000093/view.do?nttId=11067096&menuNo=200789",
-      "published": "2026-11-26T13:00:00+09:00",
-      "date": "2026-11-26",
-      "older": false,
-      "source": "한국은행",
       "category": "경제지표",
-      "region": "한국",
+      "region": "일본",
       "indicator": "금리 결정",
-      "label": "경제지표 · 한국 금리 결정"
+      "label": "경제지표 · 일본 금리 결정"
+    },
+    {
+      "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+      "title_ko": "트럼프·멜로니, 스페인 보수당 총선 승리로 산체스 패배에 환호",
+      "summary": [
+        "스페인 총선에서 보수 정당이 승리하면서 좌파 지도자이자 트럼프를 공개적으로 비판해 온 산체스가 권력에서 밀려났다.",
+        "이번 결과에 트럼프를 비롯한 우파 지도자들이 환호를 보냈다.",
+        "트럼프와 멜로니는 산체스의 패배를 반기는 입장을 나타냈다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+      "published": "2026-11-30T03:13:41+00:00",
+      "date": "2026-11-30",
+      "older": false,
+      "source": "지정학",
+      "category": "정치·정책",
+      "region": null,
+      "indicator": null,
+      "label": "정치·정책"
+    },
+    {
+      "title": "China's factory activity contracts for a second month in November as economy falters",
+      "title_ko": "중국 11월 공장 활동 2개월 연속 위축, 경제 흔들려",
+      "summary": [
+        "중국의 11월 공장 활동이 두 달 연속 위축되었다.",
+        "내수 부진이 제조업체에 부담으로 작용했다.",
+        "높은 생산 비용도 제조업체에 부담을 주었다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
+      "published": "2026-11-30T02:47:28+00:00",
+      "date": "2026-11-30",
+      "older": false,
+      "source": "지정학",
+      "category": "지정학",
+      "region": null,
+      "indicator": null,
+      "label": "지정학"
+    },
+    {
+      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+      "title_ko": "머스크의 스페이스X, 이란이 미군에 맞서 스타링크를 사용했다는 워싱턴포스트 보도를 부인하며 정정 요구",
+      "summary": [
+        "스페이스X는 이란이 미군에 맞서 스타링크를 사용했다는 워싱턴포스트 보도를 부인했다.",
+        "스페이스X는 워싱턴포스트에 해당 보도의 철회를 요구하고 있다.",
+        "스페이스X의 계약에 대한 관심과 검증이 커지는 가운데 이번 요구가 나왔다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "published": "2026-11-29T23:43:42+00:00",
+      "date": "2026-11-30",
+      "older": false,
+      "source": "AI·빅테크",
+      "category": "지정학",
+      "region": null,
+      "indicator": null,
+      "label": "지정학"
+    },
+    {
+      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+      "title_ko": "중국-미국 AI 격차, 워싱턴의 반도체 접근 규제 강화로 벌어질 수 있어",
+      "summary": [
+        "기사는 미국의 반도체 접근 제한이 이뤄지고 있다고 전한다.",
+        "모델 증류(distillation)를 억제하려는 노력도 이 제한과 함께 언급된다.",
+        "이런 조치들이 2027년까지 미국과 중국의 선도 AI 모델 간 격차를 넓힐 수 있다고 한다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "published": "2026-11-29T23:03:44+00:00",
+      "date": "2026-11-30",
+      "older": false,
+      "source": "AI·빅테크",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
+      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+      "title_ko": "트럼프 측이 후원하는 월드 리버티 파이낸셜, 암호화폐 토큰이 50% 넘게 폭락하자 바이낸스 탓",
+      "summary": [
+        "트럼프 가문이 후원하는 월드 리버티 파이낸셜과 연관된 암호화폐가 지난 하루 동안 가치의 절반 넘게 잃었다.",
+        "해당 토큰의 하락폭은 50%를 넘는 것으로 전해졌다.",
+        "월드 리버티 파이낸셜은 이번 하락의 책임을 바이낸스에 돌렸다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+      "published": "2026-11-28T21:25:53+00:00",
+      "date": "2026-11-29",
+      "older": false,
+      "source": "지정학",
+      "category": "암호화폐",
+      "region": null,
+      "indicator": null,
+      "label": "암호화폐"
     }
   ]
 }
