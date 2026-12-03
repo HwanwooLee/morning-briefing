@@ -2680,5 +2680,176 @@
     "indicator": null,
     "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
     "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+  },
+  {
+    "date": "2026-12-03",
+    "section": "AI·빅테크",
+    "category": "지정학",
+    "region": null,
+    "indicator": null,
+    "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+    "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
+  },
+  {
+    "date": "2026-12-03",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+    "link": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+  },
+  {
+    "date": "2026-12-03",
+    "section": "시장·암호화폐·유동성",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+    "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html"
+  },
+  {
+    "date": "2026-12-03",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
+    "link": "https://www.cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html"
+  },
+  {
+    "date": "2026-12-03",
+    "section": "지정학",
+    "category": "지정학",
+    "region": null,
+    "indicator": null,
+    "title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
+    "link": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html"
+  },
+  {
+    "date": "2026-12-03",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
+    "link": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html"
+  },
+  {
+    "date": "2026-12-04",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "AI, quantum computing and encryption security explained",
+    "link": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html"
+  },
+  {
+    "date": "2026-12-04",
+    "section": "AI·빅테크",
+    "category": "암호화폐",
+    "region": null,
+    "indicator": null,
+    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+    "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
+  },
+  {
+    "date": "2026-12-04",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+    "link": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html"
+  },
+  {
+    "date": "2026-12-04",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+    "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+  },
+  {
+    "date": "2026-12-04",
+    "section": "지정학",
+    "category": "지정학",
+    "region": null,
+    "indicator": null,
+    "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+    "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
+  },
+  {
+    "date": "2026-12-04",
+    "section": "지정학",
+    "category": "암호화폐",
+    "region": null,
+    "indicator": null,
+    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
+  },
+  {
+    "date": "2026-12-04",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+    "link": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html"
+  },
+  {
+    "date": "2026-12-04",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+    "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+  },
+  {
+    "date": "2026-12-04",
+    "section": "지정학",
+    "category": "암호화폐",
+    "region": null,
+    "indicator": null,
+    "title": "Bitcoin drops 12% as quantum security worries grow",
+    "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+  },
+  {
+    "date": "2026-12-04",
+    "section": "AI·빅테크",
+    "category": "암호화폐",
+    "region": null,
+    "indicator": null,
+    "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+    "link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
+  },
+  {
+    "date": "2026-12-04",
+    "section": "경제·금리",
+    "category": "경제지표",
+    "region": "미국",
+    "indicator": "FOMC",
+    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+  },
+  {
+    "date": "2026-12-04",
+    "section": "경제·금리",
+    "category": "경제지표",
+    "region": "미국",
+    "indicator": "고용",
+    "title": "The big November jobs report will be released Friday. Here's what to expect",
+    "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+  },
+  {
+    "date": "2026-12-04",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
+    "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
   }
 ]
