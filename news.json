@@ -1,7 +1,7 @@
 {
   "mode": "ai",
   "model": "claude-sonnet-5-5",
-  "updated_at": "2026-12-04T06:48:29.405230+09:00",
+  "updated_at": "2026-12-04T20:15:46.444704+09:00",
   "window": {
     "from": "2026-12-03T08:00:00+09:00",
     "description": "2026-12-03 08:00 이후"
@@ -12,11 +12,11 @@
       "source": "FRED",
       "code": "NASDAQCOM",
       "market": "US",
-      "date": "2026-12-02",
-      "close": 24689.01,
-      "prev_close": 24800.05,
-      "change_pct": -0.45,
-      "delayed": true
+      "date": "2026-12-03",
+      "close": 24773.02,
+      "prev_close": 24689.01,
+      "change_pct": 0.34,
+      "delayed": false
     },
     {
       "name": "S&P 500",
@@ -24,9 +24,9 @@
       "code": "^GSPC",
       "market": "US",
       "date": "2026-12-03",
-      "close": 7406.41,
+      "close": 7405.98,
       "prev_close": 7401.26,
-      "change_pct": 0.07,
+      "change_pct": 0.06,
       "delayed": false
     },
     {
@@ -153,17 +153,37 @@
   },
   "items": [
     {
-      "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
-      "title_ko": "젠슨 황 청문회 핵심 정리: 엔비디아 CEO에 대한 추궁은 조사가 강화되고 있음을 보여준다",
+      "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+      "title_ko": "AI 불안감 속에 올해 '빅토리아 시대' 시장이 미국 증시를 앞서고 있다",
       "summary": [
-        "젠슨 황은 청문회에서 여야 상원의원 모두에게 거센 추궁을 받았다.",
-        "트럼프는 트루스소셜에 글을 올려 엔비디아 CEO를 칭찬했다.",
-        "트럼프는 같은 글에서 민주당 의원들에 반박하는 입장을 밝혔다.",
+        "런던 FTSE 100 지수가 나스닥 100 지수의 수익률을 앞질렀다.",
+        "투자자들이 시장 변동성에 대한 방어 수단을 찾고 있다는 배경이 제시됐다.",
+        "제목은 AI에 대한 불안감이 이러한 흐름과 관련 있다고 전한다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-      "published": "2026-12-03T21:43:57+00:00",
+      "link": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+      "published": "2026-12-04T09:07:43+00:00",
+      "date": "2026-12-04",
+      "older": false,
+      "source": "지정학",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
+      "title": "AI, quantum computing and encryption security explained",
+      "title_ko": "AI, 양자컴퓨팅, 암호화 보안 쉽게 설명하기",
+      "summary": [
+        "이 기사는 암호학, 암호화, 양자내성암호(포스트 퀀텀 암호)라는 용어를 다룬다.",
+        "독자가 한 번쯤 접했을 이 용어들과 관련해 지금까지 있었던 일을 짚어 본다.",
+        "이러한 흐름이 무엇을 의미하는지 하나씩 풀어서 설명하는 글이다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+      "published": "2026-12-04T07:19:31+00:00",
       "date": "2026-12-04",
       "older": false,
       "source": "AI·빅테크",
@@ -173,24 +193,84 @@
       "label": "AI 인프라"
     },
     {
-      "title": "The big November jobs report will be released Friday. Here's what to expect",
-      "title_ko": "11월 고용보고서 금요일 발표, 예상되는 내용은?",
+      "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+      "title_ko": "미군 장병들의 증언, 쿠웨이트 이란 드론 공격에 대한 육군 조사 결과와 배치된다는 보도",
       "summary": [
-        "11월 비농업 부문 고용은 8만 6천 명 늘어난 것으로 예상된다.",
-        "이는 10월에 기록한 16만 5천 명 급증에 뒤이은 수치다.",
-        "이번 11월 고용보고서는 금요일에 발표될 예정이다.",
+        "이란의 공격에서 살아남은 미군 장병들은 군의 방어가 부실했다고 설명했다.",
+        "장병들은 의료 대응도 혼란스러웠다고 증언했다.",
+        "이러한 증언은 육군이 할 수 있는 모든 조치를 다했다고 밝힌 입장과 대조된다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-      "published": "2026-12-03T21:28:10+00:00",
+      "link": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
+      "published": "2026-12-04T06:57:20+00:00",
       "date": "2026-12-04",
       "older": false,
-      "source": "경제·금리",
-      "category": "경제지표",
-      "region": "미국",
-      "indicator": "고용",
-      "label": "경제지표 · 미국 고용"
+      "source": "지정학",
+      "category": "지정학",
+      "region": null,
+      "indicator": null,
+      "label": "지정학"
+    },
+    {
+      "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
+      "title_ko": "해적판 스트리밍 조직이 스트리밍 광고로 암호화폐 약 1,300만 달러를 챙겼고, 두목은 징역 10년을 선고받았다",
+      "summary": [
+        "베트남의 불법 스트리밍 조직 두목이 징역 10년형을 선고받았다.",
+        "이 조직은 7년 동안 테더(USDT)로 약 1,300만 달러 가까이를 벌어들였다.",
+        "수익은 스트리밍 광고를 통해 암호화폐 형태로 얻은 것으로 전해졌다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
+      "published": "2026-12-04T06:19:31+00:00",
+      "date": "2026-12-04",
+      "older": false,
+      "source": "지정학",
+      "category": "암호화폐",
+      "region": null,
+      "indicator": null,
+      "label": "암호화폐"
+    },
+    {
+      "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+      "title_ko": "젠슨 황 증언은 국가 안보에 대한 의지를 보여준다고 엔비디아가 밝혀",
+      "summary": [
+        "엔비디아는 젠슨 황의 상원 증언이 회사의 국가 안보에 대한 의지를 강조했다고 밝혔다.",
+        "엔비디아는 이 증언이 미국 기술 리더십에 대한 회사의 의지도 보여준다고 설명했다.",
+        "해당 발언은 엔비디아가 젠슨 황의 상원 증언에 대해 내놓은 입장이다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+      "published": "2026-12-04T01:57:58+00:00",
+      "date": "2026-12-04",
+      "older": false,
+      "source": "AI·빅테크",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
+      "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+      "title_ko": "아마존의 오픈 웨이트 AI 첫선, 엔비디아 네모트론 업데이트는 개발자를 끌어들이려는 미국의 시도",
+      "summary": [
+        "아마존과 엔비디아가 오픈 AI 모델에 대한 접근을 넓히고 있다.",
+        "미국 기업들이 개발자 확보를 두고 경쟁하고 있다.",
+        "중국 경쟁사들의 영향력이 커지는 상황이 이러한 경쟁의 배경이다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+      "published": "2026-12-03T23:53:46+00:00",
+      "date": "2026-12-04",
+      "older": false,
+      "source": "AI·빅테크",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
     },
     {
       "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -203,7 +283,7 @@
       ],
       "ai_summary": true,
       "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "published": "2026-12-03T21:13:49+00:00",
+      "published": "2026-12-03T22:50:01+00:00",
       "date": "2026-12-04",
       "older": false,
       "source": "경제·금리",
@@ -211,86 +291,6 @@
       "region": "미국",
       "indicator": "FOMC",
       "label": "경제지표 · 미국 FOMC"
-    },
-    {
-      "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-      "title_ko": "마이클 세일러의 스트래티지, 보안 우려로 비트코인이 회사 매입 수준을 크게 밑돌면서 급락",
-      "summary": [
-        "최근 비트코인이 급락하면서 스트래티지 주가가 크게 떨어졌다.",
-        "보안 우려가 비트코인 하락의 배경으로 언급되었고, 비트코인 가격은 회사의 매입 수준보다 훨씬 낮아졌다.",
-        "투자자들은 스트래티지의 자금 조달 사이클이 곧 위험 구간에 들어설 수 있다고 경계하고 있다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
-      "published": "2026-12-03T21:09:30+00:00",
-      "date": "2026-12-04",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "암호화폐",
-      "region": null,
-      "indicator": null,
-      "label": "암호화폐"
-    },
-    {
-      "title": "Bitcoin drops 12% as quantum security worries grow",
-      "title_ko": "비트코인, 양자 보안 우려 커지며 12% 하락",
-      "summary": [
-        "비트코인이 12% 하락했다.",
-        "암호화폐는 암호 기술을 기반으로 만들어져 있다.",
-        "업계에서는 AI나 양자 컴퓨팅의 발전이 이 암호 기술을 약화시킬 수 있다는 우려를 해 왔다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-      "published": "2026-12-03T21:06:53+00:00",
-      "date": "2026-12-04",
-      "older": false,
-      "source": "지정학",
-      "category": "암호화폐",
-      "region": null,
-      "indicator": null,
-      "label": "암호화폐"
-    },
-    {
-      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-      "title_ko": "AI가 사이버 공격 폭증을 부채질하고 있다, 암호 분야의 발견은 '큰 지진'",
-      "summary": [
-        "사이버 보안팀들이 AI의 도움을 받은 공격이 늘어나는 상황에 직면해 있다.",
-        "Anthropic의 연구가 양자 내성 암호(포스트 퀀텀)로의 전환에 더욱 시급성을 더했다.",
-        "제목은 암호 분야의 이번 발견을 '큰 지진(major earthquake)'이라고 표현하고 있다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-      "published": "2026-12-03T20:49:14+00:00",
-      "date": "2026-12-04",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
-      "title_ko": "이란, 자국 에너지 시설이 공격받으면 중동 전역에서 보복하겠다고 위협",
-      "summary": [
-        "이란은 자국 시설이 공격 대상이 될 경우 중동 전역의 에너지 기반시설을 파괴하겠다고 위협했다.",
-        "이번 위협은 이 지역에서 충돌이 격화되는 가운데 나왔다.",
-        "위협의 대상은 이란 자국이 아닌 중동 전역의 에너지 인프라로 제시되었다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
-      "published": "2026-12-03T19:37:29+00:00",
-      "date": "2026-12-04",
-      "older": false,
-      "source": "지정학",
-      "category": "지정학",
-      "region": null,
-      "indicator": null,
-      "label": "지정학"
     }
   ]
 }
