@@ -1,10 +1,10 @@
 {
   "mode": "ai",
   "model": "claude-sonnet-5-5",
-  "updated_at": "2026-12-08T16:52:10.395705+09:00",
+  "updated_at": "2026-12-09T16:08:12.897703+09:00",
   "window": {
-    "from": "2026-12-07T08:00:00+09:00",
-    "description": "2026-12-07 08:00 이후"
+    "from": "2026-12-08T08:00:00+09:00",
+    "description": "2026-12-08 08:00 이후"
   },
   "indices": [
     {
@@ -12,10 +12,10 @@
       "source": "FRED",
       "code": "NASDAQCOM",
       "market": "US",
-      "date": "2026-12-07",
-      "close": 23826.04,
-      "prev_close": 24186.78,
-      "change_pct": -1.49,
+      "date": "2026-12-08",
+      "close": 24026.1,
+      "prev_close": 23826.04,
+      "change_pct": 0.84,
       "delayed": false
     },
     {
@@ -23,10 +23,10 @@
       "source": "FMP",
       "code": "^GSPC",
       "market": "US",
-      "date": "2026-12-07",
-      "close": 7222.54,
-      "prev_close": 7297.07,
-      "change_pct": -1.02,
+      "date": "2026-12-08",
+      "close": 7257.08,
+      "prev_close": 7222.54,
+      "change_pct": 0.48,
       "delayed": false
     },
     {
@@ -34,10 +34,10 @@
       "source": "ECOS",
       "code": "802Y001/0001000",
       "market": "KR",
-      "date": "2026-12-07",
-      "close": 5223.94,
-      "prev_close": 5241.55,
-      "change_pct": -0.34,
+      "date": "2026-12-08",
+      "close": 5328.41,
+      "prev_close": 5223.94,
+      "change_pct": 2.0,
       "delayed": false
     }
   ],
@@ -153,18 +153,18 @@
   },
   "items": [
     {
-      "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-      "title_ko": "미 해군, 이란전 시작 이후 항공모함 배치 장병 14명 자살 보고",
+      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+      "title_ko": "후티 반군의 리야드 타워 공격으로 13명 부상, 미국은 이란산 원유 제재 강화",
       "summary": [
-        "미 해군은 이란전 시작 이후 항공모함에 배치된 장병 가운데 14명이 스스로 목숨을 끊었다고 보고했다.",
-        "해군 항공모함에 있던 미군 장병 중 자살로 숨진 사람이 이란전에서 적의 공격으로 숨진 사람보다 더 많다.",
-        "이 수치는 이란전이 시작된 이후를 기준으로 집계된 것이다.",
+        "후티 반군의 발사체가 리야드의 상징적 건물인 킹덤 센터 타워를 타격했다.",
+        "이번 공격은 후티와 사우디아라비아 간 충돌이 최근 한층 격화된 사례이다.",
+        "제목에 따르면 이 공격으로 13명이 부상했으며, 미국은 이란산 원유에 대한 제재를 강화하고 있다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-      "published": "2026-12-08T06:31:53+00:00",
-      "date": "2026-12-08",
+      "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+      "published": "2026-12-09T06:24:15+00:00",
+      "date": "2026-12-09",
       "older": false,
       "source": "지정학",
       "category": "지정학",
@@ -173,84 +173,104 @@
       "label": "지정학"
     },
     {
-      "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-      "title_ko": "인도 항공사 스파이스젯, 감사인 사임에 항공편 운항 중단…이란 전쟁 여파",
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "title_ko": "제목: 제이미 다이먼, 데이비드 솔로몬, 백악관 AI 보안 회의 참석 예정",
       "summary": [
-        "스파이스젯은 운항 복구를 위해 550억 루피(약 5억 9,300만 달러)를 조달할 계획이라고 밝혔다.",
-        "회사는 잠재 투자자들과 적극적으로 협의 중이라고 했다.",
-        "제목에 따르면 이 항공사의 감사인이 사임했고 항공편 운항이 중단된 상태이며, 이란 전쟁이 영향을 미친 것으로 전해졌다.",
+        "JP모건체이스, 골드만삭스, IBM의 CEO들이 백악관 AI 보안 라운드테이블에 참석할 예정이다.",
+        "이 라운드테이블에는 JD 밴스와 제이 클레이턴도 함께한다.",
+        "제이미 다이먼과 데이비드 솔로몬이 참석자로 거명되었다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
-      "published": "2026-12-08T04:48:03+00:00",
-      "date": "2026-12-08",
-      "older": false,
-      "source": "지정학",
-      "category": "지정학",
-      "region": null,
-      "indicator": null,
-      "label": "지정학"
-    },
-    {
-      "title": "China’s November import growth hit five-year high, outpacing exports for second month",
-      "title_ko": "중국 11월 수입 증가율 5년 만에 최고치, 두 달 연속 수출 증가율 앞질러",
-      "summary": [
-        "중국의 11월 수출 증가세는 예상보다 크게 둔화됐다.",
-        "11월 수입은 2021년 5월 이후 가장 빠른 속도로 증가했다.",
-        "제목에 따르면 수입 증가율은 5년 만의 최고치로, 두 달 연속 수출 증가율을 웃돌았다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-      "published": "2026-12-08T04:22:53+00:00",
-      "date": "2026-12-08",
-      "older": false,
-      "source": "지정학",
-      "category": "지정학",
-      "region": null,
-      "indicator": null,
-      "label": "지정학"
-    },
-    {
-      "title": "Australia charges man who allegedly hired private investigator to spy for China",
-      "title_ko": "호주, 중국을 위해 스파이 활동을 시키려 사설 탐정을 고용한 혐의로 남성 기소",
-      "summary": [
-        "호주 당국이 40세 남성을 기소했다.",
-        "이 남성은 중국 국가안전부를 위해 정보를 수집한 혐의를 받고 있다.",
-        "제목에 따르면 이 남성은 중국을 위한 스파이 활동에 사설 탐정을 고용한 것으로 의심받고 있다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
-      "published": "2026-12-08T04:02:20+00:00",
-      "date": "2026-12-08",
-      "older": false,
-      "source": "지정학",
-      "category": "지정학",
-      "region": null,
-      "indicator": null,
-      "label": "지정학"
-    },
-    {
-      "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-      "title_ko": "엔비디아 변호사 \"중국으로의 칩 우회 우려 중 가장 이른 사례로 기억하는 건 슈퍼마이크로 관련 건일 가능성이 높다\"",
-      "summary": [
-        "엔비디아의 법무총괄 팀 테터는 하원 위원회 두 곳에 관련 내용을 진술했다.",
-        "엔비디아는 서버를 누가 구매할지 조사한 뒤 슈퍼마이크로가 관련된 여러 거래를 막았다.",
-        "테터가 기억하는 가장 이른 중국 칩 우회 우려 사례는 슈퍼마이크로와 관련된 것으로 보인다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
-      "published": "2026-12-08T02:17:56+00:00",
-      "date": "2026-12-08",
+      "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "published": "2026-12-09T06:03:11+00:00",
+      "date": "2026-12-09",
       "older": false,
       "source": "AI·빅테크",
       "category": "AI 인프라",
       "region": null,
       "indicator": null,
       "label": "AI 인프라"
+    },
+    {
+      "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+      "title_ko": "중국의 물가 상승 동력이 약해지고 있으며, 경제학자들은 내년 생산자물가 디플레이션이 다시 나타날 수 있다고 경고",
+      "summary": [
+        "중국 경제는 최근 몇 달간 둔화 흐름이 넓게 나타났다.",
+        "제조업 활동은 위축되었다.",
+        "수출 증가율은 기대에 미치지 못했다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+      "published": "2026-12-09T04:59:38+00:00",
+      "date": "2026-12-09",
+      "older": false,
+      "source": "지정학",
+      "category": "지정학",
+      "region": null,
+      "indicator": null,
+      "label": "지정학"
+    },
+    {
+      "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+      "title_ko": "메가스피드 임원들, 미국의 반도체 불법 우회 기소 속에 중국 정보기관과 연관됐다는 보도",
+      "summary": [
+        "메가스피드의 임원 여러 명이 중국의 최고 정보기관과 접촉한 것으로 보도되었다.",
+        "이 보도는 미국 검찰이 반도체 우회(chip-diversion) 혐의로 기소를 제기한 시점에 나왔다.",
+        "보도 내용은 임원들과 중국 정보기관 사이의 연관성에 관한 것이다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+      "published": "2026-12-09T04:12:45+00:00",
+      "date": "2026-12-09",
+      "older": false,
+      "source": "AI·빅테크",
+      "category": "지정학",
+      "region": null,
+      "indicator": null,
+      "label": "지정학"
+    },
+    {
+      "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+      "title_ko": "트럼프, 연준 금리 결정 앞두고 \"어느 나라보다 낮은 금리\" 요구",
+      "summary": [
+        "트럼프 전 대통령이 연준의 정책 결정을 앞두고 어느 나라보다 낮은 금리를 요구했다.",
+        "연준은 목표치를 웃도는 물가를 잡기 위해 기준금리를 0.25%포인트 올려 4%~4.25%로 조정할 것으로 예상된다.",
+        "이번 금리 결정은 연준이 인플레이션을 억제하려는 흐름 속에서 나왔다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+      "published": "2026-12-09T03:15:59+00:00",
+      "date": "2026-12-09",
+      "older": false,
+      "source": "경제·금리",
+      "category": "정치·정책",
+      "region": null,
+      "indicator": null,
+      "label": "정치·정책"
+    },
+    {
+      "title": "Peterson: Why this could be the last boring Fed meeting",
+      "title_ko": "피터슨: 이번이 마지막 '지루한' 연준 회의일 수 있는 이유",
+      "summary": [
+        "새 의장은 연준이 논의하고 소통하는 방식을 바꾸려 한다.",
+        "이 의장은 상당한 저항의 벽에 직면해 있다.",
+        "기사는 이번 회의가 변화 이전의 마지막 조용한 회의가 될 수 있다는 관점을 제시한다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+      "published": "2026-12-08T16:05:05+00:00",
+      "date": "2026-12-09",
+      "older": false,
+      "source": "경제·금리",
+      "category": "경제지표",
+      "region": "미국",
+      "indicator": "FOMC",
+      "label": "경제지표 · 미국 FOMC"
     },
     {
       "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
@@ -271,26 +291,6 @@
       "region": null,
       "indicator": null,
       "label": "암호화폐"
-    },
-    {
-      "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
-      "title_ko": "CNBC 차이나 커넥션 뉴스레터: 글로벌 기업들이 직면한 커지는 딜레마",
-      "summary": [
-        "일부 외국 기업은 지정학적·경제적 불확실성에 대응하는 방법을 찾고 있다.",
-        "이들 기업은 중국에서 얻은 교훈을 활용해 글로벌 전략을 짜고 있다.",
-        "이 뉴스레터는 이러한 흐름을 글로벌 기업들의 커지는 딜레마로 다룬다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
-      "published": "2026-12-08T01:46:07+00:00",
-      "date": "2026-12-08",
-      "older": false,
-      "source": "지정학",
-      "category": "지정학",
-      "region": null,
-      "indicator": null,
-      "label": "지정학"
     }
   ]
 }
