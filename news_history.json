@@ -3373,5 +3373,194 @@
     "indicator": null,
     "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
     "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
+  },
+  {
+    "date": "2026-12-09",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
+    "link": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html"
+  },
+  {
+    "date": "2026-12-09",
+    "section": "지정학",
+    "category": "지정학",
+    "region": null,
+    "indicator": null,
+    "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
+    "link": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html"
+  },
+  {
+    "date": "2026-12-09",
+    "section": "지정학",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+    "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html"
+  },
+  {
+    "date": "2026-12-09",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+    "link": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+    "link": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "AI·빅테크",
+    "category": "암호화폐",
+    "region": null,
+    "indicator": null,
+    "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+    "link": "https://www.cnbc.com/2026/12/09/crypto-market-today.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+    "link": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Nvidia prioritized growth over governance. Now it's paying the price",
+    "link": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "경제·금리",
+    "category": "경제지표",
+    "region": "미국",
+    "indicator": "CPI",
+    "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+    "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "시장·암호화폐·유동성",
+    "category": "경제지표",
+    "region": "미국",
+    "indicator": "FOMC",
+    "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+    "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+    "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+    "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "지정학",
+    "category": "지정학",
+    "region": null,
+    "indicator": null,
+    "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+    "link": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "지정학",
+    "category": "지정학",
+    "region": null,
+    "indicator": null,
+    "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+    "link": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "TSMC’s November sales jump as AI chip demand stays strong",
+    "link": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+    "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "지정학",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+    "link": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+    "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "지정학",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+    "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "지정학",
+    "category": "지정학",
+    "region": null,
+    "indicator": null,
+    "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+    "link": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html"
   }
 ]

@@ -1,10 +1,10 @@
 {
   "mode": "ai",
   "model": "claude-sonnet-5-5",
-  "updated_at": "2026-12-09T16:08:12.897703+09:00",
+  "updated_at": "2026-12-10T19:48:32.182102+09:00",
   "window": {
-    "from": "2026-12-08T08:00:00+09:00",
-    "description": "2026-12-08 08:00 이후"
+    "from": "2026-12-09T08:00:00+09:00",
+    "description": "2026-12-09 08:00 이후"
   },
   "indices": [
     {
@@ -12,10 +12,10 @@
       "source": "FRED",
       "code": "NASDAQCOM",
       "market": "US",
-      "date": "2026-12-08",
-      "close": 24026.1,
-      "prev_close": 23826.04,
-      "change_pct": 0.84,
+      "date": "2026-12-09",
+      "close": 24063.38,
+      "prev_close": 24026.1,
+      "change_pct": 0.16,
       "delayed": false
     },
     {
@@ -23,10 +23,10 @@
       "source": "FMP",
       "code": "^GSPC",
       "market": "US",
-      "date": "2026-12-08",
-      "close": 7257.08,
-      "prev_close": 7222.54,
-      "change_pct": 0.48,
+      "date": "2026-12-09",
+      "close": 7258.07,
+      "prev_close": 7257.08,
+      "change_pct": 0.01,
       "delayed": false
     },
     {
@@ -34,10 +34,10 @@
       "source": "ECOS",
       "code": "802Y001/0001000",
       "market": "KR",
-      "date": "2026-12-08",
-      "close": 5328.41,
-      "prev_close": 5223.94,
-      "change_pct": 2.0,
+      "date": "2026-12-09",
+      "close": 5260.88,
+      "prev_close": 5328.41,
+      "change_pct": -1.27,
       "delayed": false
     }
   ],
@@ -153,18 +153,18 @@
   },
   "items": [
     {
-      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-      "title_ko": "후티 반군의 리야드 타워 공격으로 13명 부상, 미국은 이란산 원유 제재 강화",
+      "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+      "title_ko": "루비오, 젤렌스키가 트럼프에게 \"배은망덕\"하다고 말하며 러시아-우크라이나 전쟁 종식 협상에 대해 암울한 전망 제시",
       "summary": [
-        "후티 반군의 발사체가 리야드의 상징적 건물인 킹덤 센터 타워를 타격했다.",
-        "이번 공격은 후티와 사우디아라비아 간 충돌이 최근 한층 격화된 사례이다.",
-        "제목에 따르면 이 공격으로 13명이 부상했으며, 미국은 이란산 원유에 대한 제재를 강화하고 있다.",
+        "마코 루비오 미국 국무장관이 볼로디미르 젤렌스키 우크라이나 대통령을 \"배은망덕하다\"고 평했다.",
+        "루비오 장관은 젤렌스키 대통령이 트럼프 행정부의 키이우 지원에 의문을 제기한 점을 문제 삼았다.",
+        "루비오 장관은 러시아-우크라이나 전쟁을 끝내기 위한 협상에 대해 암울한 시각을 내놓았다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
-      "published": "2026-12-09T06:24:15+00:00",
-      "date": "2026-12-09",
+      "link": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
+      "published": "2026-12-10T09:16:23+00:00",
+      "date": "2026-12-10",
       "older": false,
       "source": "지정학",
       "category": "지정학",
@@ -173,18 +173,38 @@
       "label": "지정학"
     },
     {
-      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-      "title_ko": "제목: 제이미 다이먼, 데이비드 솔로몬, 백악관 AI 보안 회의 참석 예정",
+      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "title_ko": "중국 AI 모델, 미국 경쟁사가 성능에서 앞서고 비용 격차도 극복하면서 입지 약화",
       "summary": [
-        "JP모건체이스, 골드만삭스, IBM의 CEO들이 백악관 AI 보안 라운드테이블에 참석할 예정이다.",
-        "이 라운드테이블에는 JD 밴스와 제이 클레이턴도 함께한다.",
-        "제이미 다이먼과 데이비드 솔로몬이 참석자로 거명되었다.",
+        "기사 제목에 따르면 중국 AI 모델들은 미국 경쟁사들이 성능 면에서 우위를 보이면서 입지를 잃고 있다.",
+        "제목은 미국 경쟁사들이 비용 격차까지 극복했다고 전하고 있다.",
+        "업계 지능 벤치마크를 운영하는 Artificial Analysis의 순위에서, 목요일 기준 상위 10위 안에 든 중국 AI 모델은 없었다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-      "published": "2026-12-09T06:03:11+00:00",
-      "date": "2026-12-09",
+      "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+      "published": "2026-12-10T07:24:51+00:00",
+      "date": "2026-12-10",
+      "older": false,
+      "source": "지정학",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
+      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "title_ko": "전 슈퍼마이크로 영업 이사, 엔비디아 칩 관련 중국 거래 문제를 제기한 뒤 해고됐다며 소송 제기",
+      "summary": [
+        "전직 영업 이사가 슈퍼마이크로와 최고경영자 찰스 량을 상대로 소송을 제기했다.",
+        "그는 엔비디아 칩이 연루된 수출 규정 위반 가능성을 지적한 뒤 해고됐다고 주장한다.",
+        "제목에 따르면 문제가 된 거래는 중국과 관련되어 있다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "published": "2026-12-10T07:18:01+00:00",
+      "date": "2026-12-10",
       "older": false,
       "source": "AI·빅테크",
       "category": "AI 인프라",
@@ -193,44 +213,64 @@
       "label": "AI 인프라"
     },
     {
-      "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
-      "title_ko": "중국의 물가 상승 동력이 약해지고 있으며, 경제학자들은 내년 생산자물가 디플레이션이 다시 나타날 수 있다고 경고",
+      "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+      "title_ko": "AI 변동성 속 헤지펀드 부진 이어져… 투자자들은 계속 자금을 맡길까?",
       "summary": [
-        "중국 경제는 최근 몇 달간 둔화 흐름이 넓게 나타났다.",
-        "제조업 활동은 위축되었다.",
-        "수출 증가율은 기대에 미치지 못했다.",
+        "헤지펀드는 11월에 3개월 연속 하락했다.",
+        "기술주 변동성과 AI 관련 거래의 청산이 여러 주요 전략 유형에 타격을 주었다.",
+        "기사는 이런 부진 속에서 투자자들이 헤지펀드를 계속 지지할지 문제를 제기한다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
-      "published": "2026-12-09T04:59:38+00:00",
-      "date": "2026-12-09",
+      "link": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+      "published": "2026-12-10T06:34:35+00:00",
+      "date": "2026-12-10",
       "older": false,
       "source": "지정학",
-      "category": "지정학",
+      "category": "AI 인프라",
       "region": null,
       "indicator": null,
-      "label": "지정학"
+      "label": "AI 인프라"
     },
     {
-      "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
-      "title_ko": "메가스피드 임원들, 미국의 반도체 불법 우회 기소 속에 중국 정보기관과 연관됐다는 보도",
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "title_ko": "연준 금리 결정과 워시 기자회견의 핵심 5가지 요점",
       "summary": [
-        "메가스피드의 임원 여러 명이 중국의 최고 정보기관과 접촉한 것으로 보도되었다.",
-        "이 보도는 미국 검찰이 반도체 우회(chip-diversion) 혐의로 기소를 제기한 시점에 나왔다.",
-        "보도 내용은 임원들과 중국 정보기관 사이의 연관성에 관한 것이다.",
+        "연준은 수요일에 기준금리를 0.25%포인트 인상했다.",
+        "이번 결정과 관련해 워시가 기자회견을 열었다.",
+        "기사는 금리 결정과 기자회견에서 나온 핵심 요점 다섯 가지를 정리한 내용이다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
-      "published": "2026-12-09T04:12:45+00:00",
-      "date": "2026-12-09",
+      "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "published": "2026-12-09T22:10:57+00:00",
+      "date": "2026-12-10",
+      "older": false,
+      "source": "시장·암호화폐·유동성",
+      "category": "경제지표",
+      "region": "미국",
+      "indicator": "FOMC",
+      "label": "경제지표 · 미국 FOMC"
+    },
+    {
+      "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+      "title_ko": "암호화폐 관련주 상승, 구글 보고서가 양자컴퓨터 우려 누그러뜨리고 비트코인 5만 달러 회복",
+      "summary": [
+        "구글 연구진이 비트코인이 양자컴퓨터에 취약하다는 우려를 누그러뜨린 것으로 보이는 보고서를 발표했다.",
+        "이 보고서가 나오면서 암호화폐 관련주가 상승했다.",
+        "비트코인은 5만 달러 선을 다시 회복했다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+      "published": "2026-12-09T18:34:12+00:00",
+      "date": "2026-12-10",
       "older": false,
       "source": "AI·빅테크",
-      "category": "지정학",
+      "category": "암호화폐",
       "region": null,
       "indicator": null,
-      "label": "지정학"
+      "label": "암호화폐"
     },
     {
       "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
@@ -251,46 +291,6 @@
       "region": null,
       "indicator": null,
       "label": "정치·정책"
-    },
-    {
-      "title": "Peterson: Why this could be the last boring Fed meeting",
-      "title_ko": "피터슨: 이번이 마지막 '지루한' 연준 회의일 수 있는 이유",
-      "summary": [
-        "새 의장은 연준이 논의하고 소통하는 방식을 바꾸려 한다.",
-        "이 의장은 상당한 저항의 벽에 직면해 있다.",
-        "기사는 이번 회의가 변화 이전의 마지막 조용한 회의가 될 수 있다는 관점을 제시한다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-      "published": "2026-12-08T16:05:05+00:00",
-      "date": "2026-12-09",
-      "older": false,
-      "source": "경제·금리",
-      "category": "경제지표",
-      "region": "미국",
-      "indicator": "FOMC",
-      "label": "경제지표 · 미국 FOMC"
-    },
-    {
-      "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
-      "title_ko": "바이낸스가 150억 달러 상당 비트코인을 옮기고, 초기 채굴자도 7억 1,400만 달러를 이동시켜 양자컴퓨터 우려가 커지고 있다",
-      "summary": [
-        "바이낸스가 150억 달러 상당의 비트코인을 새 지갑으로 옮겼다.",
-        "양자컴퓨팅에 대한 우려로 오래된 비트코인 주소들이 면밀한 검토 대상이 되고 있다.",
-        "한 초기 채굴자가 7억 1,400만 달러 상당을 이동시켰다는 내용이 제목에 나와 있다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
-      "published": "2026-12-08T02:14:58+00:00",
-      "date": "2026-12-08",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "암호화폐",
-      "region": null,
-      "indicator": null,
-      "label": "암호화폐"
     }
   ]
 }
