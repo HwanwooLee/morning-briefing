@@ -3562,5 +3562,122 @@
     "indicator": null,
     "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
     "link": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "AI·빅테크",
+    "category": "경제지표",
+    "region": "미국",
+    "indicator": "CPI",
+    "title": "The Fed hiked — now all eyes are on CPI",
+    "link": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
+    "link": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html"
+  },
+  {
+    "date": "2026-12-11",
+    "section": "경제·금리",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+    "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
+  },
+  {
+    "date": "2026-12-11",
+    "section": "지정학",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Nvidia’s China problem: A map through the indictments",
+    "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+  },
+  {
+    "date": "2026-12-11",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+    "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
+  },
+  {
+    "date": "2026-12-11",
+    "section": "지정학",
+    "category": "지정학",
+    "region": null,
+    "indicator": null,
+    "title": "Michigan auto industry under pressure from China, Southern states",
+    "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html"
+  },
+  {
+    "date": "2026-12-11",
+    "section": "지정학",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
+    "link": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html"
+  },
+  {
+    "date": "2026-12-11",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+    "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+  },
+  {
+    "date": "2026-12-11",
+    "section": "지정학",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+    "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+  },
+  {
+    "date": "2026-12-11",
+    "section": "경제·금리",
+    "category": "경제지표",
+    "region": "미국",
+    "indicator": "CPI",
+    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+    "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+  },
+  {
+    "date": "2026-12-11",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+    "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html"
+  },
+  {
+    "date": "2026-12-11",
+    "section": "지정학",
+    "category": "지정학",
+    "region": null,
+    "indicator": null,
+    "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+    "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html"
+  },
+  {
+    "date": "2026-12-11",
+    "section": "지정학",
+    "category": "경제지표",
+    "region": "원자재",
+    "indicator": "유가",
+    "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+    "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
   }
 ]
