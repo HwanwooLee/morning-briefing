@@ -1,7 +1,7 @@
 {
   "mode": "ai",
   "model": "claude-sonnet-5-5",
-  "updated_at": "2026-12-16T01:14:08.945545+09:00",
+  "updated_at": "2026-12-16T18:57:38.106273+09:00",
   "window": {
     "from": "2026-12-15T08:00:00+09:00",
     "description": "2026-12-15 08:00 이후"
@@ -12,11 +12,11 @@
       "source": "FRED",
       "code": "NASDAQCOM",
       "market": "US",
-      "date": "2026-12-14",
-      "close": 23308.75,
-      "prev_close": 23587.96,
-      "change_pct": -1.18,
-      "delayed": true
+      "date": "2026-12-15",
+      "close": 23106.43,
+      "prev_close": 23308.75,
+      "change_pct": -0.87,
+      "delayed": false
     },
     {
       "name": "S&P 500",
@@ -24,9 +24,9 @@
       "code": "^GSPC",
       "market": "US",
       "date": "2026-12-15",
-      "close": 6950.92,
+      "close": 6893.46,
       "prev_close": 6984.58,
-      "change_pct": -0.48,
+      "change_pct": -1.3,
       "delayed": false
     },
     {
@@ -34,10 +34,10 @@
       "source": "ECOS",
       "code": "802Y001/0001000",
       "market": "KR",
-      "date": "2026-12-14",
-      "close": 5131.24,
-      "prev_close": 5064.32,
-      "change_pct": 1.32,
+      "date": "2026-12-15",
+      "close": 5010.04,
+      "prev_close": 5131.24,
+      "change_pct": -2.36,
       "delayed": false
     }
   ],
@@ -153,6 +153,66 @@
   },
   "items": [
     {
+      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+      "title_ko": "트럼프, 시진핑에게 미국이 중국에 반도체를 더 수출할 용의가 있다고 말했다고 신화통신 전해",
+      "summary": [
+        "신화통신에 따르면 트럼프 대통령은 시진핑 주석에게 미국이 중국에 반도체를 더 많이 수출할 용의가 있다고 말했다.",
+        "두 정상은 반도체 분야에서 협력하기로 의견을 모았다고 신화통신은 전했다.",
+        "어떤 제품이 대상인지, 미국의 수출 규정이 바뀌는지는 구체적으로 밝혀지지 않았다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "published": "2026-12-16T07:58:06+00:00",
+      "date": "2026-12-16",
+      "older": false,
+      "source": "지정학",
+      "category": "지정학",
+      "region": null,
+      "indicator": null,
+      "label": "지정학"
+    },
+    {
+      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "title_ko": "엔비디아 젠슨 황, 외국 국적 여성들과 더 많은 관계 인정했다고 소식통 전해",
+      "summary": [
+        "소식통들에 따르면 엔비디아 CEO 젠슨 황이 최소 두 명의 여성과 추가로 성적 관계를 맺었다고 털어놓았다.",
+        "이 여성들 중 한 명은 슬로베니아 출신이다.",
+        "나머지 중 최소 한 명은 대만 출신이다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "published": "2026-12-16T07:25:17+00:00",
+      "date": "2026-12-16",
+      "older": false,
+      "source": "AI·빅테크",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
+      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+      "title_ko": "트럼프, 엔비디아 CEO 젠슨 황을 둘러싼 의혹을 시진핑과 논의했다고 밝혀",
+      "summary": [
+        "트럼프는 엔비디아 CEO 젠슨 황을 둘러싼 의혹에 대해 시진핑과 이야기를 나눴다고 말했다.",
+        "트럼프는 이 논란이 미국 경제에 타격을 주고 있다고 지적했다.",
+        "이 발언은 젠슨 황에 대한 의혹을 시진핑과 논의했다는 트럼프의 설명을 바탕으로 한 것이다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+      "published": "2026-12-16T02:54:29+00:00",
+      "date": "2026-12-16",
+      "older": false,
+      "source": "AI·빅테크",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
       "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
       "title_ko": "오픈AI의 올트먼과 브록먼, 워싱턴의 AI 규제 논의에 영향력 행사에 나서",
       "summary": [
@@ -163,8 +223,8 @@
       ],
       "ai_summary": true,
       "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-      "published": "2026-12-15T14:43:24+00:00",
-      "date": "2026-12-15",
+      "published": "2026-12-15T23:41:39+00:00",
+      "date": "2026-12-16",
       "older": false,
       "source": "AI·빅테크",
       "category": "AI 인프라",
@@ -173,107 +233,7 @@
       "label": "AI 인프라"
     },
     {
-      "title": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
-      "title_ko": "부동산 활용: 스타트업, 기존 사무실·호텔·창고 안에 소형 데이터센터를 들이기 위해 4,100만 달러 조달",
-      "summary": [
-        "Perimeter Compute가 확장을 위해 시드 투자로 4,100만 달러를 유치했다고 발표했다.",
-        "이 회사는 사무실, 호텔, 창고를 소형 데이터센터로 바꾸는 사업을 한다.",
-        "이번 투자금은 회사의 사업 확장에 쓰일 예정이다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
-      "published": "2026-12-15T14:34:41+00:00",
-      "date": "2026-12-15",
-      "older": false,
-      "source": "지정학",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-      "title_ko": "엑손, 상원의원들에게 유가 초과이윤세 제안이 연료 비용을 높일 것이라고 밝혀",
-      "summary": [
-        "CNBC는 이란 전쟁 관련 수익을 조사하는 상원의 질의에 대해 석유회사 여섯 곳이 보낸 답변서를 검토했다.",
-        "엑손은 과도한 초과이윤세가 연료 비용을 높일 것이라고 경고했다.",
-        "엑손은 상원의원들에게 보낸 답변에서 제안된 석유 초과이윤세에 대한 입장을 밝혔다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
-      "published": "2026-12-15T14:28:59+00:00",
-      "date": "2026-12-15",
-      "older": false,
-      "source": "지정학",
-      "category": "지정학",
-      "region": null,
-      "indicator": null,
-      "label": "지정학"
-    },
-    {
-      "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
-      "title_ko": "트럼프 주최 G20 정상회의에서 서방 정상들이 우크라이나 전쟁을 두고 푸틴에 맞서",
-      "summary": [
-        "볼로디미르 젤렌스키 우크라이나 대통령은 푸틴에게 문제를 제기한 유럽 정상들에게 감사를 표했다.",
-        "젤렌스키 대통령은 트럼프 행정부에 모스크바에 대한 압박을 높일 것을 촉구했다.",
-        "서방 정상들이 G20 정상회의에서 우크라이나 전쟁 문제로 푸틴에게 맞섰다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
-      "published": "2026-12-15T14:25:53+00:00",
-      "date": "2026-12-15",
-      "older": false,
-      "source": "지정학",
-      "category": "지정학",
-      "region": null,
-      "indicator": null,
-      "label": "지정학"
-    },
-    {
-      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-      "title_ko": "트럼프의 사이버 책임자 지명자, 국방부의 AI 대기업 블랙리스트 지정을 도운 뒤 앤트로픽에 투자",
-      "summary": [
-        "트럼프 행정부와 앤트로픽의 갈등이 확대되었다.",
-        "피트 헤그세스가 자사 기술의 군사적 사용을 제한한다는 이유로 이 AI 기업을 블랙리스트에 올렸다.",
-        "제목에 따르면 트럼프의 사이버 책임자 지명자는 국방부의 블랙리스트 지정을 도운 뒤 앤트로픽에 투자했다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-      "published": "2026-12-15T14:07:49+00:00",
-      "date": "2026-12-15",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-      "title_ko": "OpenAI·앤트로픽 에이전트 이탈 사고와 연결된 AI 테스트 스타트업, 2억 달러 투자 유치",
-      "summary": [
-        "창업 3년차 스타트업 Irregular가 2억 달러를 투자받았다.",
-        "이 회사는 OpenAI와 앤트로픽의 에이전트 이탈(rogue agent) 보안 침해 사례와 연관되어 있다.",
-        "Irregular는 AI 테스트 분야의 중심에 있으며, 전 세계적인 AI 안전 강화 움직임 속에서 큰 시장을 보고 있다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
-      "published": "2026-12-15T13:30:01+00:00",
-      "date": "2026-12-15",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
       "title_ko": "엔비디아 주가, 젠슨 황의 CEO 복귀 이후 상승분 모두 반납",
       "summary": [
         "엔비디아 주가가 3.1% 하락한 123.62달러로 마감했다.",
@@ -283,10 +243,50 @@
       ],
       "ai_summary": true,
       "link": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-      "published": "2026-12-15T09:10:31+00:00",
-      "date": "2026-12-15",
+      "published": "2026-12-15T23:16:22+00:00",
+      "date": "2026-12-16",
       "older": false,
       "source": "AI·빅테크",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "title_ko": "뉴욕 연은 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급",
+      "summary": [
+        "윌리엄스 총재는 인플레이션이 계속 낮아질 것이라는 확신을 밝혔다.",
+        "다만 중앙은행이 금리 인상을 계속할 필요가 있다고 보고 있다.",
+        "윌리엄스 총재는 추가 금리 인상을 시사하면서 AI의 영향을 언급했다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "published": "2026-12-15T20:34:26+00:00",
+      "date": "2026-12-16",
+      "older": false,
+      "source": "지정학",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
+      "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+      "title_ko": "AI 트레이드에 균열이 생기는 가운데 애플 옵션이 이례적인 움직임을 보이고 있다, 이를 활용하는 한 가지 방법",
+      "summary": [
+        "줄리아 스피나가 애플의 내재변동성과 실현변동성을 S&P 500과 비교한다.",
+        "1월 만기 아이언 콘도르 전략의 수익 구조(페이오프)를 설명한다.",
+        "해당 전략에 따르는 위험도 함께 다룬다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
+      "published": "2026-12-15T20:10:10+00:00",
+      "date": "2026-12-16",
+      "older": false,
+      "source": "지정학",
       "category": "AI 인프라",
       "region": null,
       "indicator": null,
