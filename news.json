@@ -1,10 +1,10 @@
 {
   "mode": "ai",
   "model": "claude-sonnet-5-5",
-  "updated_at": "2026-12-16T18:57:38.106273+09:00",
+  "updated_at": "2026-12-17T11:48:00.966682+09:00",
   "window": {
-    "from": "2026-12-15T08:00:00+09:00",
-    "description": "2026-12-15 08:00 이후"
+    "from": "2026-12-16T08:00:00+09:00",
+    "description": "2026-12-16 08:00 이후"
   },
   "indices": [
     {
@@ -16,17 +16,17 @@
       "close": 23106.43,
       "prev_close": 23308.75,
       "change_pct": -0.87,
-      "delayed": false
+      "delayed": true
     },
     {
       "name": "S&P 500",
       "source": "FMP",
       "code": "^GSPC",
       "market": "US",
-      "date": "2026-12-15",
-      "close": 6893.46,
-      "prev_close": 6984.58,
-      "change_pct": -1.3,
+      "date": "2026-12-16",
+      "close": 6974.08,
+      "prev_close": 6893.46,
+      "change_pct": 1.17,
       "delayed": false
     },
     {
@@ -34,10 +34,10 @@
       "source": "ECOS",
       "code": "802Y001/0001000",
       "market": "KR",
-      "date": "2026-12-15",
-      "close": 5010.04,
-      "prev_close": 5131.24,
-      "change_pct": -2.36,
+      "date": "2026-12-16",
+      "close": 5039.69,
+      "prev_close": 5010.04,
+      "change_pct": 0.59,
       "delayed": false
     }
   ],
@@ -153,6 +153,46 @@
   },
   "items": [
     {
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "title_ko": "마이크로소프트와 아마존, 트럼프 행정부의 자발적 AI 안전 협약에 동참",
+      "summary": [
+        "아마존과 마이크로소프트가 다른 기술 기업 여섯 곳과 함께 백악관의 협약에 참여했다.",
+        "이 협약은 기업 내부의 AI 안전 전담팀을 두도록 요구한다.",
+        "협약은 독립적인 감사와 이사회 차원의 감독도 요구한다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "published": "2026-12-17T01:22:57+00:00",
+      "date": "2026-12-17",
+      "older": false,
+      "source": "AI·빅테크",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
+      "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+      "title_ko": "칼시 트레이더들, 비트코인이 10만 달러보다 먼저 2만 5,000달러에 도달할 확률을 거의 50%로 평가",
+      "summary": [
+        "한 연방 기관이 12월 초 보안 인프라를 업그레이드하라고 경고한 뒤, 트레이더들은 비트코인이 2만 5,000달러까지 떨어질 확률을 60%로 평가했다.",
+        "이 평가는 비트코인이 10만 달러에 도달하기 전에 2만 5,000달러까지 하락하는지를 두고 이뤄졌다.",
+        "제목에는 칼시(Kalshi) 트레이더들이 같은 시나리오에 거의 50%의 확률을 부여했다고 나와 있다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+      "published": "2026-12-17T01:16:01+00:00",
+      "date": "2026-12-17",
+      "older": false,
+      "source": "지정학",
+      "category": "암호화폐",
+      "region": null,
+      "indicator": null,
+      "label": "암호화폐"
+    },
+    {
       "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
       "title_ko": "트럼프, 시진핑에게 미국이 중국에 반도체를 더 수출할 용의가 있다고 말했다고 신화통신 전해",
       "summary": [
@@ -163,8 +203,8 @@
       ],
       "ai_summary": true,
       "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-      "published": "2026-12-16T07:58:06+00:00",
-      "date": "2026-12-16",
+      "published": "2026-12-16T23:48:08+00:00",
+      "date": "2026-12-17",
       "older": false,
       "source": "지정학",
       "category": "지정학",
@@ -173,58 +213,18 @@
       "label": "지정학"
     },
     {
-      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-      "title_ko": "엔비디아 젠슨 황, 외국 국적 여성들과 더 많은 관계 인정했다고 소식통 전해",
+      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+      "title_ko": "캘리포니아에서 도난당한 트랙터 트레일러에서 2억 달러 상당의 엔비디아 칩 발견",
       "summary": [
-        "소식통들에 따르면 엔비디아 CEO 젠슨 황이 최소 두 명의 여성과 추가로 성적 관계를 맺었다고 털어놓았다.",
-        "이 여성들 중 한 명은 슬로베니아 출신이다.",
-        "나머지 중 최소 한 명은 대만 출신이다.",
+        "캘리포니아에서 도난당한 트랙터 트레일러에서 2억 달러 상당의 엔비디아 칩이 발견되었다.",
+        "엔비디아는 이미 AI 칩의 유통과 판매를 두고 의회로부터 질의를 받고 있다.",
+        "이 질의는 젠슨 황 관련 스캔들 이후에 나온 것이다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-      "published": "2026-12-16T07:25:17+00:00",
-      "date": "2026-12-16",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-      "title_ko": "트럼프, 엔비디아 CEO 젠슨 황을 둘러싼 의혹을 시진핑과 논의했다고 밝혀",
-      "summary": [
-        "트럼프는 엔비디아 CEO 젠슨 황을 둘러싼 의혹에 대해 시진핑과 이야기를 나눴다고 말했다.",
-        "트럼프는 이 논란이 미국 경제에 타격을 주고 있다고 지적했다.",
-        "이 발언은 젠슨 황에 대한 의혹을 시진핑과 논의했다는 트럼프의 설명을 바탕으로 한 것이다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-      "published": "2026-12-16T02:54:29+00:00",
-      "date": "2026-12-16",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-      "title_ko": "오픈AI의 올트먼과 브록먼, 워싱턴의 AI 규제 논의에 영향력 행사에 나서",
-      "summary": [
-        "오픈AI의 샘 올트먼 CEO와 그레그 브록먼 사장이 안전 기준에 대한 자신들의 구상을 공유할 예정이다.",
-        "두 사람은 AI를 전담하는 새로운 연방 기관의 설립 가능성도 제시할 예정이다.",
-        "이는 워싱턴 DC에서 진행되는 AI 규제 논의와 관련된 행보이다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-      "published": "2026-12-15T23:41:39+00:00",
-      "date": "2026-12-16",
+      "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+      "published": "2026-12-16T23:11:24+00:00",
+      "date": "2026-12-17",
       "older": false,
       "source": "AI·빅테크",
       "category": "AI 인프라",
@@ -243,8 +243,8 @@
       ],
       "ai_summary": true,
       "link": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-      "published": "2026-12-15T23:16:22+00:00",
-      "date": "2026-12-16",
+      "published": "2026-12-16T22:00:23+00:00",
+      "date": "2026-12-17",
       "older": false,
       "source": "AI·빅테크",
       "category": "AI 인프라",
@@ -253,44 +253,44 @@
       "label": "AI 인프라"
     },
     {
-      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-      "title_ko": "뉴욕 연은 총재 윌리엄스, 추가 금리 인상 시사하며 AI의 영향 언급",
+      "title": "Apple announces $8.5 billion deal with Micron for memory",
+      "title_ko": "애플, 마이크론과 85억 달러 규모 메모리 계약 발표",
       "summary": [
-        "윌리엄스 총재는 인플레이션이 계속 낮아질 것이라는 확신을 밝혔다.",
-        "다만 중앙은행이 금리 인상을 계속할 필요가 있다고 보고 있다.",
-        "윌리엄스 총재는 추가 금리 인상을 시사하면서 AI의 영향을 언급했다.",
+        "애플이 마이크론과 85억 달러 규모의 메모리 계약을 발표했다.",
+        "마이크론은 애플의 셀룰러 모뎀에 들어갈 특수 메모리를 생산한다.",
+        "생산은 마이크론의 버지니아 시설에서 이루어진다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-      "published": "2026-12-15T20:34:26+00:00",
-      "date": "2026-12-16",
+      "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "published": "2026-12-16T20:48:55+00:00",
+      "date": "2026-12-17",
       "older": false,
-      "source": "지정학",
+      "source": "AI·빅테크",
       "category": "AI 인프라",
       "region": null,
       "indicator": null,
       "label": "AI 인프라"
     },
     {
-      "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
-      "title_ko": "AI 트레이드에 균열이 생기는 가운데 애플 옵션이 이례적인 움직임을 보이고 있다, 이를 활용하는 한 가지 방법",
+      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "title_ko": "트럼프, 가상자산으로 거금을 벌었지만 이제 수십억 달러 규모의 가족 자산이 증발하고 있다",
       "summary": [
-        "줄리아 스피나가 애플의 내재변동성과 실현변동성을 S&P 500과 비교한다.",
-        "1월 만기 아이언 콘도르 전략의 수익 구조(페이오프)를 설명한다.",
-        "해당 전략에 따르는 위험도 함께 다룬다.",
+        "도널드 트럼프 대통령이 가상자산을 적극 지지하고 있다.",
+        "트럼프 가족의 월드 리버티 파이낸셜(World Liberty Financial)이 토큰 가격 하락과 스테이블코인 준비금 감소로 압박을 받고 있다.",
+        "이 압박은 점점 커지고 있다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
-      "published": "2026-12-15T20:10:10+00:00",
-      "date": "2026-12-16",
+      "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "published": "2026-12-16T20:33:59+00:00",
+      "date": "2026-12-17",
       "older": false,
-      "source": "지정학",
-      "category": "AI 인프라",
+      "source": "AI·빅테크",
+      "category": "암호화폐",
       "region": null,
       "indicator": null,
-      "label": "AI 인프라"
+      "label": "암호화폐"
     }
   ]
 }
