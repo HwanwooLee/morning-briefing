@@ -4192,5 +4192,122 @@
     "indicator": "금리 결정",
     "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
     "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+  },
+  {
+    "date": "2026-12-18",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "How managers can coach their teams as AI changes the job",
+    "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html"
+  },
+  {
+    "date": "2026-12-18",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+    "link": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
+  },
+  {
+    "date": "2026-12-18",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+    "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+  },
+  {
+    "date": "2026-12-19",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Google launches Gemini Helium AI model that can cut coding costs",
+    "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+  },
+  {
+    "date": "2026-12-19",
+    "section": "시장·암호화폐·유동성",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+    "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+  },
+  {
+    "date": "2026-12-19",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+    "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+  },
+  {
+    "date": "2026-12-19",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+    "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+  },
+  {
+    "date": "2026-12-19",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+    "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+  },
+  {
+    "date": "2026-12-19",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+    "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+  },
+  {
+    "date": "2026-12-20",
+    "section": "지정학",
+    "category": "지정학",
+    "region": null,
+    "indicator": null,
+    "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+    "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
+  },
+  {
+    "date": "2026-12-21",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+  },
+  {
+    "date": "2026-12-21",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+    "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+  },
+  {
+    "date": "2026-12-21",
+    "section": "지정학",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding",
+    "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
   }
 ]
