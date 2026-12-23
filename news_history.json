@@ -4417,5 +4417,68 @@
     "indicator": null,
     "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
     "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
+  },
+  {
+    "date": "2026-12-22",
+    "section": "지정학",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
+    "link": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+    "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "지정학",
+    "category": "지정학",
+    "region": null,
+    "indicator": null,
+    "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+    "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "지정학",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+    "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Chip stocks fall after House passes bill tightening AI export controls",
+    "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+    "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "AI·빅테크",
+    "category": "암호화폐",
+    "region": null,
+    "indicator": null,
+    "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+    "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
   }
 ]
