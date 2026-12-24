@@ -1,10 +1,10 @@
 {
   "mode": "ai",
   "model": "claude-sonnet-5-5",
-  "updated_at": "2026-12-23T11:55:19.420441+09:00",
+  "updated_at": "2026-12-24T11:55:09.401638+09:00",
   "window": {
-    "from": "2026-12-22T08:00:00+09:00",
-    "description": "2026-12-22 08:00 이후"
+    "from": "2026-12-23T08:00:00+09:00",
+    "description": "2026-12-23 08:00 이후"
   },
   "indices": [
     {
@@ -12,10 +12,10 @@
       "source": "FRED",
       "code": "NASDAQCOM",
       "market": "US",
-      "date": "2026-12-21",
-      "close": 25017.28,
-      "prev_close": 24888.18,
-      "change_pct": 0.52,
+      "date": "2026-12-22",
+      "close": 24745.98,
+      "prev_close": 25017.28,
+      "change_pct": -1.08,
       "delayed": true
     },
     {
@@ -23,10 +23,10 @@
       "source": "FMP",
       "code": "^GSPC",
       "market": "US",
-      "date": "2026-12-22",
-      "close": 7318.07,
-      "prev_close": 7349.16,
-      "change_pct": -0.42,
+      "date": "2026-12-23",
+      "close": 7378.44,
+      "prev_close": 7318.07,
+      "change_pct": 0.82,
       "delayed": false
     },
     {
@@ -34,10 +34,10 @@
       "source": "ECOS",
       "code": "802Y001/0001000",
       "market": "KR",
-      "date": "2026-12-22",
-      "close": 5173.41,
-      "prev_close": 5290.34,
-      "change_pct": -2.21,
+      "date": "2026-12-23",
+      "close": 5223.44,
+      "prev_close": 5173.41,
+      "change_pct": 0.97,
       "delayed": false
     }
   ],
@@ -153,18 +153,78 @@
   },
   "items": [
     {
-      "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-      "title_ko": "비트코인, 앤트로픽 연구가 양자 우려를 누그러뜨린 듯 보이자 반등",
+      "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+      "title_ko": "인사이드 인디아 뉴스레터: 세계 최대 디지털 시장 중 하나인 인도, 아동의 소셜미디어·AI 사용 제한에 나선다",
       "summary": [
-        "클로드를 만든 회사 앤트로픽의 연구 결과가 나왔다.",
-        "이 결과는 AI 발전으로 비트코인 네트워크가 해킹에 취약해질 수 있다는 투자자들의 우려를 완화한 것으로 보인다.",
-        "이런 흐름 속에서 비트코인이 상승세(반등)를 보였다.",
+        "인도가 아동의 소셜미디어와 인공지능(AI) 사용을 제한하는 방향으로 움직이고 있다.",
+        "제안된 가이드라인과 관련해 전문가들이 경고를 내놓았다.",
+        "전문가들은 이 가이드라인이 아동 데이터에 대한 디지털 개인정보 보호법(Digital Personal Data Protection Act)의 처벌 규정과 연계될 수 있다고 지적했다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-      "published": "2026-12-23T00:08:53+00:00",
-      "date": "2026-12-23",
+      "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+      "published": "2026-12-23T23:58:09+00:00",
+      "date": "2026-12-24",
+      "older": false,
+      "source": "AI·빅테크",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "title_ko": "미중, 트럼프가 AI 반도체 수출 법안을 검토하는 가운데 무역 휴전을 6개월 연장",
+      "summary": [
+        "미국과 중국은 무역 휴전을 7월 10일까지 연장하기로 합의했다.",
+        "이번 연장은 6개월 기간으로 제목에 나와 있다.",
+        "도널드 트럼프 대통령은 AI 반도체 수출 통제를 강화하는 법안을 검토하고 있다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "published": "2026-12-23T22:12:49+00:00",
+      "date": "2026-12-24",
+      "older": false,
+      "source": "AI·빅테크",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
+      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "title_ko": "알티미터 거스트너, 주가가 '무시하기엔 너무 싸졌다'며 엔비디아·코어위브 매수 재개",
+      "summary": [
+        "브래드 거스트너는 5월에 자신의 회사가 AI 구축 관련 투자 비중을 줄였다.",
+        "그는 엔비디아와 코어위브의 주가가 가파르게 떨어지면서 두 종목이 저렴해졌다고 말했다.",
+        "이에 따라 그는 두 종목을 다시 매수하기 시작했다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "published": "2026-12-23T21:37:12+00:00",
+      "date": "2026-12-24",
+      "older": false,
+      "source": "AI·빅테크",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
+      "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "title_ko": "비트코인의 4년 주기, 금리 인상과 양자컴퓨터 우려가 기관 수요를 흔드는 가운데 2027년에 큰 시험대에 오른다",
+      "summary": [
+        "비트코인의 4년 주기가 2027년에 시험대에 오른다는 내용입니다.",
+        "투자자들은 반등 가능성, 연준(Fed)의 금리 인상 베팅, 양자컴퓨팅 우려를 함께 따져 보고 있습니다.",
+        "제목에 따르면 금리 인상과 양자컴퓨터 우려가 기관 수요에 부담을 주는 요인으로 제시됩니다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "published": "2026-12-23T21:02:02+00:00",
+      "date": "2026-12-24",
       "older": false,
       "source": "AI·빅테크",
       "category": "암호화폐",
@@ -173,18 +233,18 @@
       "label": "암호화폐"
     },
     {
-      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-      "title_ko": "트럼프, AI 반도체 수출통제 법안 서명 여부 열어 둬",
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "title_ko": "ASML, 엔비디아를 겨냥한 미국 AI 칩 법안에 반대하는 로비 활동 추진 계획",
       "summary": [
-        "트럼프 대통령은 중국행 첨단 AI 반도체에 대한 미국의 수출통제를 강화하는 초당적 법안에 서명할지 질문받았다.",
-        "이에 트럼프는 \"두고 보자(we'll see)\"라고 답했다.",
-        "서명 여부에 대해 분명한 입장을 밝히지 않고 열어 둔 것이다.",
+        "ASML은 중국에서 일부 반도체 제조 장비를 판매하고 정비하는 능력을 제한할 수 있는 미국 법안에 반발하고 있다.",
+        "회사는 이 법안에 맞서 로비 활동을 벌일 계획이다.",
+        "해당 법안은 엔비디아를 겨냥한 미국의 AI 칩 관련 법안이다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-      "published": "2026-12-22T22:38:03+00:00",
-      "date": "2026-12-23",
+      "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "published": "2026-12-23T17:10:38+00:00",
+      "date": "2026-12-24",
       "older": false,
       "source": "AI·빅테크",
       "category": "AI 인프라",
@@ -193,57 +253,37 @@
       "label": "AI 인프라"
     },
     {
-      "title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "title_ko": "미 하원, AI 수출통제 강화 법안 통과 후 반도체주 하락",
+      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+      "title_ko": "UAE '스파이 셰이크', 민주당이 의회 권력을 잡기 몇 주 전 트럼프 일가 가상자산 지분 49% 포기",
       "summary": [
-        "반도체주가 미 하원의 AI 수출통제 강화 법안 통과 이후 하락했다.",
-        "ASML은 이 미국 법안이 중국 내 반도체 제조 장비의 정비·서비스 제공 능력을 제한할 수 있다고 경고했다.",
-        "ASML은 해당 법안이 반도체 부족을 악화시키고 중국의 대체 수단 개발을 자극할 수 있다고 밝혔다.",
+        "한 UAE 셰이크가 트럼프 일가의 가상자산 사업인 월드 리버티 파이낸셜(World Liberty Financial)에서 자신의 지분을 정리했다.",
+        "해당 지분은 49%로 보도되었으며, 제목에는 그가 '스파이 셰이크'로 불린다고 적혀 있다.",
+        "이번 지분 정리는 민주당이 의회를 넘겨받기 전에 이뤄졌다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "published": "2026-12-22T21:20:19+00:00",
-      "date": "2026-12-23",
+      "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+      "published": "2026-12-23T16:40:33+00:00",
+      "date": "2026-12-24",
       "older": false,
       "source": "AI·빅테크",
-      "category": "AI 인프라",
+      "category": "암호화폐",
       "region": null,
       "indicator": null,
-      "label": "AI 인프라"
+      "label": "암호화폐"
     },
     {
-      "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-      "title_ko": "S&P 500 올해 최대 상승 종목은 AI 기업이 아니다, 지금부터의 매매 방법은",
+      "title": "Trump says 'no immediate plan' for new military action against Iran",
+      "title_ko": "트럼프, 이란에 대한 새 군사 행동 \"당장 계획 없다\"",
       "summary": [
-        "모더나는 올해 730% 넘게 올랐다.",
-        "올해 하루 10% 넘게 오른 날이 13번 있었다.",
-        "모더나가 S&P 500 종목 가운데 올해 가장 큰 상승을 기록했고, AI 관련 종목이 아니다.",
+        "트럼프 대통령은 이란에 대한 새로운 군사 행동을 당장 계획하고 있지 않다고 말했다.",
+        "트럼프 대통령은 이스라엘 총리 가디 아이젠코트와 처음 만난 뒤 이같이 밝혔다.",
+        "이는 벤야민 네타냐후가 이란에 대한 새로운 공격을 촉구한 지 몇 시간 뒤에 나온 발언이다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-      "published": "2026-12-22T20:17:23+00:00",
-      "date": "2026-12-23",
-      "older": false,
-      "source": "지정학",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-      "title_ko": "상원 민주당 의원, 이란 전쟁 관련 헤그세스 국방장관에 의회 증언 요구",
-      "summary": [
-        "로드아일랜드주 민주당 소속 잭 리드 상원의원이 피트 헤그세스 국방장관에게 증언을 요청했다.",
-        "리드 의원은 다음 회기에 상원 군사위원회 위원장을 맡을 예정이다.",
-        "리드 의원은 헤그세스 장관의 증언 시점으로 1월을 제시했다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-      "published": "2026-12-22T18:44:50+00:00",
+      "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+      "published": "2026-12-23T03:11:07+00:00",
       "date": "2026-12-23",
       "older": false,
       "source": "지정학",
@@ -251,46 +291,6 @@
       "region": null,
       "indicator": null,
       "label": "지정학"
-    },
-    {
-      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "title_ko": "하원, 엔비디아 스캔들 여파 속에 AI 수출통제 법안 통과시켜 트럼프에게 넘겨",
-      "summary": [
-        "하원이 AI 수출통제 법안들을 통과시켜 트럼프 대통령에게 보냈다.",
-        "엔비디아 CEO 젠슨 황과 관련된 스캔들이 불거진 가운데 법안 처리가 이뤄졌다.",
-        "의원들은 중국의 첨단 AI 칩 접근을 단속하자는 움직임을 다시 강하게 추진했다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "published": "2026-12-22T17:04:39+00:00",
-      "date": "2026-12-23",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-      "title_ko": "SAP, AI 따라잡기 위해 Pigment 인수 추진... 소식통 \"가격은 30억 달러\"",
-      "summary": [
-        "SAP는 클라우드 포트폴리오를 구축하는 데 수백억 달러를 쓴 뒤, 이제 AI에서 더 큰 역할을 하려고 자금을 쓰고 있다.",
-        "SAP가 Pigment와 거래를 추진하고 있다.",
-        "한 소식통은 이 거래의 가격을 30억 달러로 전했다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-      "published": "2026-12-22T16:32:32+00:00",
-      "date": "2026-12-23",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
     }
   ]
 }
