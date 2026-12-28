@@ -1,10 +1,10 @@
 {
   "mode": "ai",
   "model": "claude-sonnet-5-5",
-  "updated_at": "2026-12-25T11:45:46.847750+09:00",
+  "updated_at": "2026-12-28T11:22:52.207158+09:00",
   "window": {
-    "from": "2026-12-24T08:00:00+09:00",
-    "description": "2026-12-24 08:00 이후"
+    "from": "2026-12-25T08:00:00+09:00",
+    "description": "2026-12-25 08:00 이후"
   },
   "indices": [
     {
@@ -12,11 +12,11 @@
       "source": "FRED",
       "code": "NASDAQCOM",
       "market": "US",
-      "date": "2026-12-23",
-      "close": 25028.96,
-      "prev_close": 24745.98,
-      "change_pct": 1.14,
-      "delayed": true
+      "date": "2026-12-24",
+      "close": 25187.15,
+      "prev_close": 25028.96,
+      "change_pct": 0.63,
+      "delayed": false
     },
     {
       "name": "S&P 500",
@@ -153,6 +153,106 @@
   },
   "items": [
     {
+      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+      "title_ko": "쿠바와의 전쟁 가능성에 의원들 움찔, 트럼프는 위협 수위 높여",
+      "summary": [
+        "트럼프가 쿠바에 대한 위협의 수위를 높이고 있다.",
+        "쿠바와의 전쟁 가능성에 의원들이 반발하며 움츠러드는 반응을 보이고 있다.",
+        "다음 주 하원과 상원의 권력을 넘겨받는 민주당은 새로운 군사 충돌에 강하게 맞서겠다는 입장이다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+      "published": "2026-12-27T22:45:36+00:00",
+      "date": "2026-12-28",
+      "older": false,
+      "source": "지정학",
+      "category": "지정학",
+      "region": null,
+      "indicator": null,
+      "label": "지정학"
+    },
+    {
+      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "title_ko": "이란 원자력청장 \"이란의 핵 활동은 이전보다 더 강력하다\"",
+      "summary": [
+        "이란 원자력기구(AEOI) 수장은 이란의 핵 활동이 이전보다 더 강력하다고 말했다.",
+        "그는 이란이 국제 사찰단의 입국을 허용할 계획이 없다고 밝혔다.",
+        "이 발언은 이란 원자력기구 수장이 직접 한 것이다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "published": "2026-12-27T13:42:06+00:00",
+      "date": "2026-12-27",
+      "older": false,
+      "source": "지정학",
+      "category": "지정학",
+      "region": null,
+      "indicator": null,
+      "label": "지정학"
+    },
+    {
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "title_ko": "중국의 '판박이' 자동차들, 서방 자동차 업체를 두 개의 전선에서 싸우게 만들다",
+      "summary": [
+        "BYD는 랜드로버 디펜더에 대한 영국 내 디자인권에 이의를 제기하고 있다.",
+        "체리의 쟈쿠 7은 이보크와 닮았다는 평을 받으며 영국 신차 판매 순위 1위에 올랐다.",
+        "기사 제목은 이러한 중국산 유사 디자인 차량 때문에 서방 업체들이 두 개의 전선에서 대응해야 한다고 전한다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "published": "2026-12-27T06:00:01+00:00",
+      "date": "2026-12-27",
+      "older": false,
+      "source": "지정학",
+      "category": "지정학",
+      "region": null,
+      "indicator": null,
+      "label": "지정학"
+    },
+    {
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "title_ko": "AI의 중앙은행 공격과 UBS의 마이애미 이전? 한 은행이 내놓은 2027년 10가지 파격 전망",
+      "summary": [
+        "Syz Group은 2027년에 대한 10가지 시장 시나리오를 제시했다.",
+        "이 시나리오에는 중앙은행을 겨냥한 사이버 공격이 포함되어 있다.",
+        "또한 UBS의 마이애미 이전, 체중 감량 알약으로 인한 포장식품 수요 감소도 시나리오에 들어 있다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "published": "2026-12-26T06:00:01+00:00",
+      "date": "2026-12-26",
+      "older": false,
+      "source": "지정학",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "title_ko": "AI가 사이버 공격을 가속하고 있다, 수법은 낯익다",
+      "summary": [
+        "인공지능이 사이버 보안 전문가들에게 판도를 바꾸고 있다.",
+        "해커들은 여전히 익숙한 침입 수법을 사용하고 있다.",
+        "기사는 AI가 사이버 공격을 빠르게 만들고 있다고 전한다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "published": "2026-12-25T12:00:01+00:00",
+      "date": "2026-12-25",
+      "older": false,
+      "source": "AI·빅테크",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
       "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
       "title_ko": "기술 기업 CEO가 말하는 면접 최고의 팁: AI의 실수를 어떻게 잡아냈는지 설명할 준비를 하라",
       "summary": [
@@ -191,106 +291,6 @@
       "region": null,
       "indicator": null,
       "label": "암호화폐"
-    },
-    {
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "title_ko": "무기화된 AI로 2027년 최고 투자 분야는 사이버보안, 에어비앤비 초기 투자자 릭 하이츠먼 밝혀",
-      "summary": [
-        "퍼스트마크 캐피털의 창업자이자 파트너인 릭 하이츠먼이 사이버보안 기업에 공격적으로 투자하고 있다고 말했다.",
-        "그는 AI를 이용한 공격이 급격히 늘고 있는 것을 그 이유로 들었다.",
-        "기사 제목은 그를 에어비앤비의 초기 투자자로 소개하며, 2027년 최고의 투자 분야로 사이버보안을 꼽았다고 전한다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "published": "2026-12-24T16:34:28+00:00",
-      "date": "2026-12-25",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "title_ko": "코스피 호황부터 K팝 AI까지: 2026년 기술이 한국을 어떻게 바꿔 놓았나",
-      "summary": [
-        "한국의 AI 붐은 반도체 업계 종사자들의 보수에 변화를 가져왔다.",
-        "반도체 관련 학과로 학생들이 몰리는 현상이 나타났다.",
-        "AI는 공공 서비스와 대중문화에도 도입되었다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "published": "2026-12-24T06:41:17+00:00",
-      "date": "2026-12-24",
-      "older": false,
-      "source": "경제·금리",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-      "title_ko": "AI가 사이버 공격을 가속하고 있다…전문가들 \"2027년에는 피해 더 커질 것\" 경고",
-      "summary": [
-        "AI는 2026년에 공격자들이 더 빠르게 움직이도록 도왔다.",
-        "사이버 보안 전문가들은 2027년에 더 힘든 시험이 닥칠 것이라고 경고한다.",
-        "전문가들은 AI로 인한 사이버 공격 피해가 앞으로 더 커질 수 있다고 우려한다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-      "published": "2026-12-24T06:00:02+00:00",
-      "date": "2026-12-24",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-      "title_ko": "인사이드 인디아 뉴스레터: 세계 최대 디지털 시장 중 하나인 인도, 아동의 소셜미디어·AI 사용 제한에 나선다",
-      "summary": [
-        "인도가 아동의 소셜미디어와 인공지능(AI) 사용을 제한하는 방향으로 움직이고 있다.",
-        "제안된 가이드라인과 관련해 전문가들이 경고를 내놓았다.",
-        "전문가들은 이 가이드라인이 아동 데이터에 대한 디지털 개인정보 보호법(Digital Personal Data Protection Act)의 처벌 규정과 연계될 수 있다고 지적했다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-      "published": "2026-12-23T23:58:09+00:00",
-      "date": "2026-12-24",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "title_ko": "미중, 트럼프가 AI 반도체 수출 법안을 검토하는 가운데 무역 휴전을 6개월 연장",
-      "summary": [
-        "미국과 중국은 무역 휴전을 7월 10일까지 연장하기로 합의했다.",
-        "이번 연장은 6개월 기간으로 제목에 나와 있다.",
-        "도널드 트럼프 대통령은 AI 반도체 수출 통제를 강화하는 법안을 검토하고 있다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "published": "2026-12-23T22:12:49+00:00",
-      "date": "2026-12-24",
-      "older": true,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
     }
   ]
 }
