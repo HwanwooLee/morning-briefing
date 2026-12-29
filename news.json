@@ -1,10 +1,10 @@
 {
   "mode": "ai",
   "model": "claude-sonnet-5-5",
-  "updated_at": "2026-12-28T11:22:52.207158+09:00",
+  "updated_at": "2026-12-29T13:25:14.478913+09:00",
   "window": {
-    "from": "2026-12-25T08:00:00+09:00",
-    "description": "2026-12-25 08:00 이후"
+    "from": "2026-12-28T08:00:00+09:00",
+    "description": "2026-12-28 08:00 이후"
   },
   "indices": [
     {
@@ -16,17 +16,17 @@
       "close": 25187.15,
       "prev_close": 25028.96,
       "change_pct": 0.63,
-      "delayed": false
+      "delayed": true
     },
     {
       "name": "S&P 500",
       "source": "FMP",
       "code": "^GSPC",
       "market": "US",
-      "date": "2026-12-24",
-      "close": 7430.93,
-      "prev_close": 7378.44,
-      "change_pct": 0.71,
+      "date": "2026-12-28",
+      "close": 7418.97,
+      "prev_close": 7430.93,
+      "change_pct": -0.16,
       "delayed": false
     },
     {
@@ -34,10 +34,10 @@
       "source": "ECOS",
       "code": "802Y001/0001000",
       "market": "KR",
-      "date": "2026-12-24",
-      "close": 5246.43,
-      "prev_close": 5223.44,
-      "change_pct": 0.44,
+      "date": "2026-12-28",
+      "close": 5139.09,
+      "prev_close": 5246.43,
+      "change_pct": -2.05,
       "delayed": false
     }
   ],
@@ -153,6 +153,126 @@
   },
   "items": [
     {
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "title_ko": "트럼프, 이란이 협상에 대한 워싱턴의 의지에 의문을 제기하는 가운데 미국이 호르무즈를 \"완전히 통제\"하고 있다고 말해",
+      "summary": [
+        "트럼프는 미국이 호르무즈를 \"완전히 통제\"하고 있다고 말했다.",
+        "12월 14일부터 호르무즈와 그 주변에서 수십 척의 선박이 공격을 받았다.",
+        "이란은 직접 협상이 워싱턴이 자국의 요구를 받아들이는지에 달려 있다고 밝혔다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "published": "2026-12-29T03:59:33+00:00",
+      "date": "2026-12-29",
+      "older": false,
+      "source": "지정학",
+      "category": "지정학",
+      "region": null,
+      "indicator": null,
+      "label": "지정학"
+    },
+    {
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "title_ko": "이란 전쟁이 암호화폐를 시험대에 올렸다: 두바이와 비트코인은 어떻게 버텼나",
+      "summary": [
+        "이란 전쟁으로 두바이의 암호화폐 산업이 타격을 받았다.",
+        "거래소 자금 흐름은 몇 주 안에 회복되었다.",
+        "유가와 미국의 제재가 2027년 상황에 영향을 줄 수 있다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "published": "2026-12-29T03:44:43+00:00",
+      "date": "2026-12-29",
+      "older": false,
+      "source": "AI·빅테크",
+      "category": "지정학",
+      "region": null,
+      "indicator": null,
+      "label": "지정학"
+    },
+    {
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "title_ko": "AI 투자부터 유가 충격까지: 차트 6개로 보는 격동의 2026년",
+      "summary": [
+        "기록적인 주식시장 랠리, 요동치는 AI 관련 거래, 석유 공급 차질, 통화정책의 방향 전환이 2026년을 특징지었다.",
+        "이런 흐름들이 겹치면서 2026년은 투자자들의 위험 선호도를 시험한 한 해였다.",
+        "기사는 이러한 변화를 차트 6개로 정리해 보여준다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "published": "2026-12-28T17:31:11+00:00",
+      "date": "2026-12-29",
+      "older": false,
+      "source": "시장·암호화폐·유동성",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "title_ko": "싱가포르, 전 엔비디아 고객사 메가스피드를 1억 6,200만 달러 이상의 범죄수익 혐의로 기소",
+      "summary": [
+        "싱가포르 당국이 메가스피드를 범죄수익 이전을 공모한 혐의로 기소했다.",
+        "대상은 엔비디아 기반 서버 576대로, 가치는 1억 6,184만 달러에 달한다.",
+        "검찰은 해당 서버가 범죄로 얻은 수익이라고 주장하고 있다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "published": "2026-12-28T17:16:45+00:00",
+      "date": "2026-12-29",
+      "older": false,
+      "source": "AI·빅테크",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "title_ko": "트럼프, 1월 1일부터 캐나다산 자동차·부품 관세 50%로 인상할 수 있어",
+      "summary": [
+        "도널드 트럼프 대통령은 8월 트루스소셜 게시글에서 1월 1일이라는 시한을 발표했다.",
+        "이 발표는 양국 간 무역 협상에서 진전이 없는 상황에서 나왔다.",
+        "캐나다산 자동차와 자동차 부품에 대한 관세가 50%로 오를 수 있다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "published": "2026-12-28T13:00:41+00:00",
+      "date": "2026-12-28",
+      "older": false,
+      "source": "지정학",
+      "category": "지정학",
+      "region": null,
+      "indicator": null,
+      "label": "지정학"
+    },
+    {
+      "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "title_ko": "코스피 호황부터 K팝 AI까지: 2026년 기술이 한국을 어떻게 바꿔 놓았나",
+      "summary": [
+        "한국의 AI 붐은 반도체 업계 종사자들의 보수에 변화를 가져왔다.",
+        "AI 붐은 반도체 관련 학위를 택하는 학생들을 끌어들였다.",
+        "AI는 공공 서비스와 대중문화 영역에도 들어왔다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "published": "2026-12-28T03:51:54+00:00",
+      "date": "2026-12-28",
+      "older": false,
+      "source": "경제·금리",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
       "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
       "title_ko": "쿠바와의 전쟁 가능성에 의원들 움찔, 트럼프는 위협 수위 높여",
       "summary": [
@@ -165,132 +285,12 @@
       "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
       "published": "2026-12-27T22:45:36+00:00",
       "date": "2026-12-28",
-      "older": false,
+      "older": true,
       "source": "지정학",
       "category": "지정학",
       "region": null,
       "indicator": null,
       "label": "지정학"
-    },
-    {
-      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-      "title_ko": "이란 원자력청장 \"이란의 핵 활동은 이전보다 더 강력하다\"",
-      "summary": [
-        "이란 원자력기구(AEOI) 수장은 이란의 핵 활동이 이전보다 더 강력하다고 말했다.",
-        "그는 이란이 국제 사찰단의 입국을 허용할 계획이 없다고 밝혔다.",
-        "이 발언은 이란 원자력기구 수장이 직접 한 것이다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-      "published": "2026-12-27T13:42:06+00:00",
-      "date": "2026-12-27",
-      "older": false,
-      "source": "지정학",
-      "category": "지정학",
-      "region": null,
-      "indicator": null,
-      "label": "지정학"
-    },
-    {
-      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-      "title_ko": "중국의 '판박이' 자동차들, 서방 자동차 업체를 두 개의 전선에서 싸우게 만들다",
-      "summary": [
-        "BYD는 랜드로버 디펜더에 대한 영국 내 디자인권에 이의를 제기하고 있다.",
-        "체리의 쟈쿠 7은 이보크와 닮았다는 평을 받으며 영국 신차 판매 순위 1위에 올랐다.",
-        "기사 제목은 이러한 중국산 유사 디자인 차량 때문에 서방 업체들이 두 개의 전선에서 대응해야 한다고 전한다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-      "published": "2026-12-27T06:00:01+00:00",
-      "date": "2026-12-27",
-      "older": false,
-      "source": "지정학",
-      "category": "지정학",
-      "region": null,
-      "indicator": null,
-      "label": "지정학"
-    },
-    {
-      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-      "title_ko": "AI의 중앙은행 공격과 UBS의 마이애미 이전? 한 은행이 내놓은 2027년 10가지 파격 전망",
-      "summary": [
-        "Syz Group은 2027년에 대한 10가지 시장 시나리오를 제시했다.",
-        "이 시나리오에는 중앙은행을 겨냥한 사이버 공격이 포함되어 있다.",
-        "또한 UBS의 마이애미 이전, 체중 감량 알약으로 인한 포장식품 수요 감소도 시나리오에 들어 있다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-      "published": "2026-12-26T06:00:01+00:00",
-      "date": "2026-12-26",
-      "older": false,
-      "source": "지정학",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-      "title_ko": "AI가 사이버 공격을 가속하고 있다, 수법은 낯익다",
-      "summary": [
-        "인공지능이 사이버 보안 전문가들에게 판도를 바꾸고 있다.",
-        "해커들은 여전히 익숙한 침입 수법을 사용하고 있다.",
-        "기사는 AI가 사이버 공격을 빠르게 만들고 있다고 전한다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-      "published": "2026-12-25T12:00:01+00:00",
-      "date": "2026-12-25",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-      "title_ko": "기술 기업 CEO가 말하는 면접 최고의 팁: AI의 실수를 어떻게 잡아냈는지 설명할 준비를 하라",
-      "summary": [
-        "채용 책임자들은 AI의 실수를 알아채는 능력이 지원자를 돋보이게 한다고 말한다.",
-        "모호한 상황을 다루는 능력도 지원자를 차별화하는 요소로 꼽힌다.",
-        "지속적인 학습 역시 지원자를 돋보이게 하는 요소로 언급된다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-      "published": "2026-12-25T01:00:01+00:00",
-      "date": "2026-12-25",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "title_ko": "UAE '스파이 셰이크', 트럼프 가족이 추진 중인 암호화폐 은행 지분 49% 포기…관계자 전언",
-      "summary": [
-        "아랍에미리트(UAE)의 '스파이 셰이크'가 트럼프 가족이 설립을 추진하는 암호화폐 은행의 지분 49%를 포기했다고 한 관계자가 밝혔다.",
-        "이번 지분 정리는 민주당이 UAE의 트럼프 일가 월드 리버티 파이낸셜(World Liberty Financial) 투자와 이후 미국의 정책 결정을 조사할 준비를 하는 가운데 나왔다.",
-        "민주당은 UAE의 투자와 그 뒤 이어진 미국 정책 결정 사이의 관련성을 조사하려 하고 있다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "published": "2026-12-25T00:22:25+00:00",
-      "date": "2026-12-25",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "암호화폐",
-      "region": null,
-      "indicator": null,
-      "label": "암호화폐"
     }
   ]
 }
