@@ -4723,5 +4723,50 @@
     "indicator": null,
     "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
     "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+  },
+  {
+    "date": "2026-12-29",
+    "section": "지정학",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+    "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+    "link": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "AI·빅테크",
+    "category": "AI 인프라",
+    "region": null,
+    "indicator": null,
+    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+    "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "지정학",
+    "category": "지정학",
+    "region": null,
+    "indicator": null,
+    "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+    "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "지정학",
+    "category": "지정학",
+    "region": null,
+    "indicator": null,
+    "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+    "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
   }
 ]
