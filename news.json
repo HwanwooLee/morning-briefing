@@ -1,10 +1,10 @@
 {
   "mode": "ai",
   "model": "claude-sonnet-5-5",
-  "updated_at": "2026-12-31T12:03:25.247404+09:00",
+  "updated_at": "2027-01-01T12:14:12.631347+09:00",
   "window": {
-    "from": "2026-12-30T08:00:00+09:00",
-    "description": "2026-12-30 08:00 이후"
+    "from": "2026-12-31T08:00:00+09:00",
+    "description": "2026-12-31 08:00 이후"
   },
   "indices": [
     {
@@ -12,10 +12,10 @@
       "source": "FRED",
       "code": "NASDAQCOM",
       "market": "US",
-      "date": "2026-12-29",
-      "close": 24936.33,
-      "prev_close": 25090.63,
-      "change_pct": -0.61,
+      "date": "2026-12-30",
+      "close": 24729.82,
+      "prev_close": 24936.33,
+      "change_pct": -0.83,
       "delayed": true
     },
     {
@@ -23,10 +23,10 @@
       "source": "FMP",
       "code": "^GSPC",
       "market": "US",
-      "date": "2026-12-30",
-      "close": 7331.44,
-      "prev_close": 7393.4,
-      "change_pct": -0.84,
+      "date": "2026-12-31",
+      "close": 7265.61,
+      "prev_close": 7331.44,
+      "change_pct": -0.9,
       "delayed": false
     },
     {
@@ -153,24 +153,123 @@
   },
   "items": [
     {
-      "title": "China's factory activity contracts for a third straight month",
-      "title_ko": "중국 공장 활동, 3개월 연속 위축",
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "title_ko": "트럼프, 캐나다산 자동차 관세 35%로 인상",
       "summary": [
-        "비제조업 PMI는 50을 기록했다.",
-        "이는 11월의 49.7보다 높은 수치다.",
-        "비제조업 PMI는 두 달 연속 이어진 위축 흐름에서 벗어났다.",
+        "트럼프 대통령이 캐나다산 자동차에 대한 관세를 35%로 올렸다.",
+        "백악관은 이번 관세 조치가 캐나다의 행동에 대한 대응이라고 밝혔다.",
+        "백악관은 해당 캐나다의 행동이 미국의 국가 안보를 해친다고 주장했다.",
         "자세한 내용은 원문 확인 필요"
       ],
       "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-      "published": "2026-12-31T02:42:53+00:00",
-      "date": "2026-12-31",
+      "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "published": "2026-12-31T23:22:08+00:00",
+      "date": "2027-01-01",
       "older": false,
-      "source": "경제·금리",
+      "source": "지정학",
       "category": "지정학",
       "region": null,
       "indicator": null,
       "label": "지정학"
+    },
+    {
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "title_ko": "FAA, AI 기업 에어 스페이스 인텔리전스 지분 확보 가능성 담은 계약 체결",
+      "summary": [
+        "FAA는 목요일에 항공 분야 AI 기업과 계약을 맺었다고 발표했다.",
+        "이번 계약은 항공 여행을 개선하고 현재의 인프라를 현대화하기 위한 것이다.",
+        "제목에 따르면 이 계약에는 해당 기업인 에어 스페이스 인텔리전스의 지분을 확보할 가능성이 포함돼 있다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "published": "2026-12-31T21:18:13+00:00",
+      "date": "2027-01-01",
+      "older": false,
+      "source": "지정학",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
+    },
+    {
+      "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+      "title_ko": "10년물 국채 수익률, 이란 관련 보도에 유가 상승하며 5.2%로 급등하며 2026년 마감",
+      "summary": [
+        "미국 대출의 핵심 기준인 10년물 국채 수익률이 5.2%로 뛰며 2026년을 마쳤다.",
+        "이는 연말 기준으로 2001년 이후 처음으로 5%를 웃돈 수준이다.",
+        "투자자들은 인플레이션, 금리 인상, 정치적 위험을 함께 따져 보고 있으며, 이란 관련 보도에 유가도 올랐다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "published": "2026-12-31T21:09:58+00:00",
+      "date": "2027-01-01",
+      "older": false,
+      "source": "지정학",
+      "category": "지정학",
+      "region": null,
+      "indicator": null,
+      "label": "지정학"
+    },
+    {
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "title_ko": "유가, 5년 만에 최대 연간 상승폭 기록…트럼프, 이란 재공습 검토",
+      "summary": [
+        "뉴욕타임스가 도널드 트럼프 대통령이 이란에 대한 대규모 신규 공습을 검토 중이라고 보도했다.",
+        "이 보도 이후 브렌트유와 WTI 원유 선물 가격이 상승했다.",
+        "유가는 최근 5년 중 가장 큰 연간 상승폭을 기록했다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "published": "2026-12-31T20:07:56+00:00",
+      "date": "2027-01-01",
+      "older": false,
+      "source": "지정학",
+      "category": "경제지표",
+      "region": "원자재",
+      "indicator": "유가",
+      "label": "경제지표 · 원자재 유가"
+    },
+    {
+      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "title_ko": "중국, 대만 분쟁 시 미군 개입을 막는 방안을 예행연습했다고 미 국방부 밝혀",
+      "summary": [
+        "미 국방부에 따르면 중국은 대만 분쟁 상황에서 미군의 접근을 막는 방법을 예행연습했다.",
+        "중국은 대만을 타격하거나 봉쇄하거나 장악하는 선택지를 넓힌 것으로 전해졌다.",
+        "이 내용은 미 국방부의 발표를 근거로 한 것이다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "published": "2026-12-31T17:03:21+00:00",
+      "date": "2027-01-01",
+      "older": false,
+      "source": "지정학",
+      "category": "지정학",
+      "region": null,
+      "indicator": null,
+      "label": "지정학"
+    },
+    {
+      "title": "What to know before giving personal AI agents access to your data or money",
+      "title_ko": "개인 AI 에이전트에 데이터나 돈에 대한 접근을 허용하기 전에 알아둘 점",
+      "summary": [
+        "개인 AI 에이전트가 소비자와 직장인의 생활을 더 편리하게 만들고 있다.",
+        "AI 전문가들은 개인정보 보호, 오류, 책임 소재와 관련해 경고 신호를 보내고 있다.",
+        "자세한 내용은 원문 확인 필요"
+      ],
+      "ai_summary": true,
+      "link": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
+      "published": "2026-12-31T17:00:01+00:00",
+      "date": "2027-01-01",
+      "older": false,
+      "source": "AI·빅테크",
+      "category": "AI 인프라",
+      "region": null,
+      "indicator": null,
+      "label": "AI 인프라"
     },
     {
       "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
@@ -183,114 +282,14 @@
       ],
       "ai_summary": true,
       "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-      "published": "2026-12-30T13:25:09+00:00",
-      "date": "2026-12-30",
+      "published": "2026-12-31T12:27:24+00:00",
+      "date": "2026-12-31",
       "older": false,
       "source": "지정학",
       "category": "암호화폐",
       "region": null,
       "indicator": null,
       "label": "암호화폐"
-    },
-    {
-      "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-      "title_ko": "비트코인 2027년 가장 대담한 전망 나왔다… 2만 5,000달러에서 15만 달러까지",
-      "summary": [
-        "여러 전문가가 2026년에 비트코인이 신고점을 찍을 것으로 봤지만 실제로는 그렇게 되지 않았다.",
-        "기사는 그 이유로 보안 우려와 거시경제 요인이 시장에 부담을 준 점을 든다.",
-        "2027년 전망은 2만 5,000달러에서 15만 달러까지 넓게 갈린다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-      "published": "2026-12-30T06:44:35+00:00",
-      "date": "2026-12-30",
-      "older": false,
-      "source": "AI·빅테크",
-      "category": "암호화폐",
-      "region": null,
-      "indicator": null,
-      "label": "암호화폐"
-    },
-    {
-      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-      "title_ko": "중국 증시, 2022년 이후 최악의 해를 향해 가고 있어... 2027년 전망은?",
-      "summary": [
-        "중국 주식시장이 2022년 이후 가장 부진한 한 해를 보낼 흐름이다.",
-        "중국이 인공지능(AI) 강국으로 부상했다.",
-        "AI 부상으로 기술주 비중이 큰 아시아 지수들은 상승했다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-      "published": "2026-12-30T04:51:27+00:00",
-      "date": "2026-12-30",
-      "older": false,
-      "source": "지정학",
-      "category": "지정학",
-      "region": null,
-      "indicator": null,
-      "label": "지정학"
-    },
-    {
-      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-      "title_ko": "트럼프의 쿠바 공격이 중국의 대만 계획에 의미할 수 있는 것",
-      "summary": [
-        "트럼프가 연휴 기간 의원들에게 중국의 대만 공격이 이제 \"불가피하다\"고 경고했다고 전해진다.",
-        "이 경고는 수출 통제 법안이 통과된 상황과 관련해 나왔다고 보도되었다.",
-        "기사는 트럼프의 쿠바 공격이 중국의 대만 계획에 어떤 의미를 가질 수 있는지를 다룬다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-      "published": "2026-12-29T21:31:47+00:00",
-      "date": "2026-12-30",
-      "older": true,
-      "source": "지정학",
-      "category": "지정학",
-      "region": null,
-      "indicator": null,
-      "label": "지정학"
-    },
-    {
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "title_ko": "구글, 사이버 침해로 공격자가 제미나이 AI 모델 코드를 훔쳤다고 밝혀",
-      "summary": [
-        "구글은 제출 문서(filing)를 통해 공격자가 직원 자격 증명(credential)을 이용했다고 밝혔다.",
-        "공격자는 테스트 환경에서 구글의 인기 AI 모델 두 개의 코드를 훔쳤다.",
-        "이 침해는 지난주에 발생한 것으로 전해졌다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-      "published": "2026-12-29T21:08:46+00:00",
-      "date": "2026-12-30",
-      "older": true,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
-    },
-    {
-      "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
-      "title_ko": "알파벳의 AI 보안 침해 소식에 사이버 보안주 상승, 앤스로픽·스페이스X에 대한 향후 대응도 다룬다",
-      "summary": [
-        "제목에 따르면 알파벳의 AI 관련 보안 침해 소식에 사이버 보안 관련 주식들이 상승했다.",
-        "제목에 따르면 앤스로픽과 스페이스X에 대한 다음 대응 계획도 함께 다룬다.",
-        "투자 클럽은 평일마다 오전 10시 20분(미 동부시간)에 \"모닝 미팅\"을 연다.",
-        "자세한 내용은 원문 확인 필요"
-      ],
-      "ai_summary": true,
-      "link": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
-      "published": "2026-12-29T16:16:00+00:00",
-      "date": "2026-12-30",
-      "older": true,
-      "source": "AI·빅테크",
-      "category": "AI 인프라",
-      "region": null,
-      "indicator": null,
-      "label": "AI 인프라"
     }
   ]
 }
